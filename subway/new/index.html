@@ -8,16 +8,17 @@
   <link rel="icon" type="image/x-icon" href="../../forrest.ico">
   <link rel="stylesheet" href="../../assets/site.css">
   <link rel="stylesheet" href="../../assets/ride.css">
+  <link rel="stylesheet" href="../../assets/subway.css?v=5">
   <script src="../../assets/theme.js"></script>
 </head>
 
-<body>
+<body class="ride-page">
 
   <header class="top">
-    <a class="top-id" href="../">Subway Tracker</a>
+    <a class="top-id" href="../" aria-label="Subway Tracker">Subway Tracker</a>
     <nav class="nav" aria-label="Subway">
       <a href="../">Index</a>
-      <a href="." aria-current="page">New ride</a>
+      <a href="." aria-current="page">New Ride</a>
       <a href="/rides/">The Ledger</a>
       <a href="../favorites/">Favorites</a>
       <a href="../stats/">Statistics</a>
@@ -44,7 +45,7 @@
             <select id="line">
               <option value="">Select a line</option>
             </select>
-            <span id="lineBullet" style="font-size: 1.5rem;"></span>
+            <span id="lineBullet" aria-hidden="true"></span>
           </div>
         </div>
 
@@ -84,9 +85,9 @@
           </label>
         </div>
 
-        <div class="wide actions">
+        <div class="wide actions ride-actions">
           <button type="submit" id="submitButton" class="primary">Submit Ride</button>
-          <a href="/rides/" class="label">View the Ledger →</a>
+          <a href="/rides/">View the Ledger</a>
         </div>
       </form>
 
@@ -108,7 +109,8 @@
         <div class="train" id="train">
           <div class="car">
             <div class="windows">
-              <i class="win"></i><i class="win"></i><i class="win"></i><i class="win"></i><i class="win"></i><i class="win"></i>
+              <i class="win"></i><i class="win"></i><i class="win"></i><i class="win"></i><i class="win"></i><i
+                class="win"></i>
             </div>
             <div class="band"><span class="train-bullet" id="trainBullet"></span></div>
             <i class="wheel"></i><i class="wheel"></i><i class="wheel"></i><i class="wheel"></i>
@@ -119,9 +121,9 @@
       <div class="confirm" id="confirmation" hidden>
         <p class="label muted" id="confirmMeta">Ride #0</p>
         <p class="confirm-route" id="confirmRoute"></p>
-        <div class="actions">
+        <div class="actions ride-actions">
           <button type="button" id="againBtn" class="primary">Add another ride</button>
-          <a href="/rides/" class="label">View the Ledger →</a>
+          <a href="/rides/">View the Ledger</a>
         </div>
       </div>
 
@@ -132,7 +134,7 @@
 
   <footer class="foot">
     <span>Tools just for me to use :)</span>
-    <a href="../">← Subway index</a>
+    <a href="../">Subway index</a>
   </footer>
 
   <script src="../../assets/site.js"></script>

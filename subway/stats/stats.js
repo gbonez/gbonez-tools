@@ -70,12 +70,12 @@ const chartTheme = {
     ink: '#e8e4d8',
     dim: '#8a877d',
     rule: '#2c2d2f',
-    panel: '#0b0b0b',
-    paper: '#efebe0',
-    hover: '#ffb8f2',
-    green: '#3dff5c',
-    mono: 'ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace',
-    sans: '"Helvetica Neue", Helvetica, Arial, sans-serif'
+    panel: '#171a18',
+    paper: '#f1f3ef',
+    hover: '#f9dbe5',
+    green: '#ffb28e',
+    mono: '"DM Sans", Helvetica, sans-serif',
+    sans: '"DM Sans", Helvetica, sans-serif'
 };
 
 Chart.defaults.font.family = chartTheme.mono;
@@ -218,8 +218,8 @@ const doughnutCenter = {
 
 const colors = {
     primary: chartTheme.green,
-    secondary: '#5563ff',
-    accent: '#ffb8f2'
+    secondary: '#0039a6',
+    accent: '#ff6319'
 };
 
 // Official MTA line colors
@@ -1327,7 +1327,7 @@ function updateRidesOverTimeChart(rides) {
 
         // One colour per year, drawn from the site palette
         const yearPalette = [
-            '#3dff5c', '#5563ff', '#ffb8f2', '#e8e4d8', '#ff6319',
+            '#00add0', '#0039a6', '#ffb28e', '#e8e4d8', '#ff6319',
             '#00add0', '#fccc0a', '#b933ad', '#8a877d', '#ee352e'
         ];
 

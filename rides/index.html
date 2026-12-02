@@ -7,16 +7,17 @@
   <title>The Ledger — Subway Tracker</title>
   <link rel="icon" type="image/x-icon" href="/forrest.ico">
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/subway.css?v=4">
   <script src="/assets/theme.js"></script>
 </head>
 
-<body>
+<body class="ledger-page">
 
   <header class="top">
-    <a class="top-id" href="/subway/">Subway Tracker</a>
+    <a class="top-id" href="/subway/" aria-label="Subway Tracker">Subway Tracker</a>
     <nav class="nav" aria-label="Subway">
       <a href="/subway/">Index</a>
-      <a href="/subway/new/">New ride</a>
+      <a href="/subway/new/">New Ride</a>
       <a href="/rides/" aria-current="page">The Ledger</a>
       <a href="/subway/favorites/">Favorites</a>
       <a href="/subway/stats/">Statistics</a>
@@ -30,9 +31,9 @@
       <h1 class="display display--md">The Ledger</h1>
     </section>
 
-    <section class="sect">
+    <section class="sect ledger-search">
       <div class="sect-head">
-        <h2>Find</h2>
+        <h2>Search Rides</h2>
         <span class="label muted">01 / Search</span>
       </div>
 
@@ -66,17 +67,17 @@
       </div>
     </section>
 
-    <section class="sect sect--flush">
+    <section class="sect sect--flush ledger-results">
       <div class="sect-head">
         <h2>Ledger</h2>
         <span class="status" id="resultCount" aria-live="polite">Loading rides...</span>
       </div>
 
-      <div class="actions pad" style="margin-bottom: 1.25rem;">
-        <a href="/subway/new/" class="label">+ New ride</a>
+      <div class="actions pad ledger-actions">
+        <a href="/subway/new/" class="ledger-new">New Ride</a>
         <button type="button" class="ghost" id="refreshBtn">Refresh</button>
         <button type="button" class="ghost" id="exportBtn">Export CSV</button>
-        <button type="button" class="danger" id="clearTableBtn">Clear table</button>
+        <button type="button" class="danger" id="clearTableBtn">Clear Table</button>
       </div>
 
       <div id="message" class="msg pad-msg" role="status"></div>
@@ -104,7 +105,7 @@
 
   <footer class="foot">
     <span>Tools just for me to use :)</span>
-    <a href="/subway/">← Subway index</a>
+    <a href="/subway/">Subway index</a>
   </footer>
 
   <script src="/assets/site.js"></script>
