@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A running log of every song gbonez has played.">
+  <meta name="theme-color" content="#111110">
+  <meta name="referrer" content="no-referrer">
+  <title>Recent — Music — gbonez.org</title>
+  <link rel="stylesheet" href="/assets/music.css">
+  <script defer src="/assets/music.js"></script>
+</head>
+<body data-page="recent">
+  <header class="masthead">
+    <a class="wordmark" href="/" aria-label="Back to gbonez.org">gbonez<span>.org</span></a>
+    <nav class="nav" aria-label="Music sections">
+      <a href="/music/">Overview</a>
+      <a href="/music/tracks/">Tracks</a>
+      <a href="/music/artists/">Artists</a>
+      <a href="/music/albums/">Albums</a>
+      <a href="/music/genres/">Genres</a>
+      <a href="/music/recent/" aria-current="page">Recent</a>
+    </nav>
+  </header>
+
+  <section class="page-head">
+    <div><span class="eyebrow">Library / 05</span><h1>Recent</h1></div>
+    <p id="headNote">Every play in order, newest first. No judgement, only timestamps.</p>
+  </section>
+
+  <main class="library">
+    <form id="filters" class="filters" autocomplete="off">
+      <div class="toolbar">
+        <div class="periods" id="periods" role="group" aria-label="Time period">
+          <button type="button" data-period="7d" aria-pressed="false">7 days</button>
+          <button type="button" data-period="30d" aria-pressed="false">30 days</button>
+          <button type="button" data-period="90d" aria-pressed="false">90 days</button>
+          <button type="button" data-period="365d" aria-pressed="false">12 months</button>
+          <button type="button" data-period="all" aria-pressed="true">Overall</button>
+        </div>
+        <label class="search"><span class="sr-only">Search songs</span><input name="song" type="search" placeholder="Search by song title"><button type="submit">Search</button></label>
+      </div>
+      <details class="more">
+        <summary>More filters +</summary>
+        <div class="fields">
+          <label>Artist<input name="artist" type="search" placeholder="Any artist"></label>
+          <label>Album<input name="album" type="search" placeholder="Any album"></label>
+          <label>Genre<input name="genre" type="search" list="genreList" placeholder="Any genre"><datalist id="genreList"></datalist></label>
+          <label>Genre source<select name="source"><option value="">Any source</option><option value="spotify">Spotify</option><option value="musicbrainz">MusicBrainz</option><option value="lastfm">Last.fm</option><option value="discogs">Discogs</option><option value="deezer">Deezer</option></select></label>
+          <label>Played from (UTC)<input name="start" type="date"></label>
+          <label>Played to (UTC)<input name="end" type="date"></label>
+          <div class="filter-actions"><button type="submit">Apply</button><button type="reset">Clear all ×</button></div>
+        </div>
+      </details>
+    </form>
+
+    <div class="result-bar meta"><span id="resultCount" aria-live="polite">Loading the archive</span><span id="filterStatus"></span></div>
+    <div class="message" id="message" role="status" aria-live="polite"></div>
+    <div id="feed"></div>
+    <div class="pagination"><button id="previous" type="button">← Previous</button><span class="meta" id="pageLabel">Page 1</span><button id="next" type="button">Next →</button></div>
+  </main>
+
+  <footer>
+    <span class="footer-title">Still<br>listening.</span>
+    <div class="meta"><span>Powered by Spotify Web API</span><span>Dates and times are UTC</span><a href="/music/">Back to overview ↑</a></div>
+  </footer>
+</body>
+</html>

@@ -179,6 +179,16 @@ body {
   --glow: rgba(255, 217, 160, 0.24);
 }
 
+.bubble--music {
+  --x: 50%;
+  --y: 52%;
+  --bubble-size: 9.5rem;
+  --c1: #fff7f2;
+  --c2: #ff9a86;
+  --c3: #e05c4f;
+  --glow: rgba(255, 154, 134, 0.24);
+}
+
 .bubble:hover,
 .bubble:focus-visible {
   --c1: #ffffff;
@@ -278,22 +288,27 @@ body {
 @media (max-aspect-ratio: 4/5) {
   .bubble--subway {
     --x: 36%;
-    --y: 20%;
+    --y: 16%;
   }
 
   .bubble--forrestle {
     --x: 66%;
-    --y: 38%;
+    --y: 33%;
   }
 
   .bubble--photo {
     --x: 34%;
-    --y: 60%;
+    --y: 50%;
   }
 
   .bubble--socials {
     --x: 66%;
-    --y: 80%;
+    --y: 67%;
+  }
+
+  .bubble--music {
+    --x: 34%;
+    --y: 84%;
   }
 }
 

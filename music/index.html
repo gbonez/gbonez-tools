@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What gbonez has been listening to lately, straight from Spotify.">
+  <meta name="theme-color" content="#f0ff3d">
+  <meta name="referrer" content="no-referrer">
+  <title>Music — gbonez.org</title>
+  <link rel="stylesheet" href="/assets/music.css">
+  <script defer src="/assets/music.js"></script>
+</head>
+<body data-page="home">
+  <header class="masthead">
+    <a class="wordmark" href="/" aria-label="Back to gbonez.org">gbonez<span>.org</span></a>
+    <nav class="nav" aria-label="Music sections">
+      <a href="/music/" aria-current="page">Overview</a>
+      <a href="/music/tracks/">Tracks</a>
+      <a href="/music/artists/">Artists</a>
+      <a href="/music/albums/">Albums</a>
+      <a href="/music/genres/">Genres</a>
+      <a href="/music/recent/">Recent</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="pageTitle">
+      <div class="hero__rail mono" aria-hidden="true"><span>01</span><span>Last 30 days</span><span>Spotify</span></div>
+      <div class="hero__copy">
+        <p class="eyebrow">gbonez / listening report</p>
+        <h1 id="pageTitle"><span>On</span><span>Repeat</span></h1>
+        <div class="hero__caption">
+          <p id="heroLine">Counting the replays. Please hold.</p>
+          <p class="meta" id="heroStamp">Loading the archive</p>
+        </div>
+      </div>
+      <div class="hero__art" id="heroArt">
+        <p class="hero__art-empty" id="heroEmpty">No. 1<br>pending</p>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Last 30 days at a glance">
+      <div><strong id="statPlays">—</strong><span class="meta">plays</span></div>
+      <div><strong id="statTracks">—</strong><span class="meta">different tracks</span></div>
+      <div><strong id="statArtists">—</strong><span class="meta">artists</span></div>
+      <div><strong id="statMinutes">—</strong><span class="meta">minutes listened</span></div>
+    </section>
+
+    <div class="message section" id="message" role="status" aria-live="polite"></div>
+
+    <div class="section tops" id="tops">
+      <section class="panel panel--ink" aria-labelledby="songsTitle">
+        <div class="section-head">
+          <div><span class="eyebrow">02 / Top ten</span><h2 id="songsTitle">Songs</h2></div>
+          <p>The ten tracks that wouldn't leave, ranked by plays in the last 30 days.</p>
+        </div>
+        <ol class="rank-list" id="topTracks"></ol>
+        <a class="see-all" href="/music/tracks/">Full track library →</a>
+      </section>
+      <section class="panel panel--blue" aria-labelledby="artistsTitle">
+        <div class="section-head">
+          <div><span class="eyebrow">03 / Top ten</span><h2 id="artistsTitle">Artists</h2></div>
+          <p>Ten names doing most of the heavy lifting in your headphones.</p>
+        </div>
+        <ol class="rank-list" id="topArtists"></ol>
+        <a class="see-all" href="/music/artists/">Every artist →</a>
+      </section>
+    </div>
+
+    <section class="section patterns" aria-labelledby="patternsTitle" id="patterns" hidden>
+      <div class="section-head">
+        <div><span class="eyebrow">04 / The patterns</span><h2 id="patternsTitle">How it<br>sounds</h2></div>
+        <p>Thirty days of listening, flattened into shapes. Daily volume, the hours you're awake for it, and the genres it keeps landing on.</p>
+      </div>
+      <div class="chart-grid">
+        <article class="chart chart--wide"><header><span class="meta">Plays per day</span><span class="meta" id="dayMax"></span></header><div class="bars" id="dayBars" role="img" aria-label="Plays per day"></div><div class="axis meta"><span id="dayFrom"></span><span id="dayTo"></span></div></article>
+        <article class="chart"><header><span class="meta">Time of day</span><span class="meta">UTC hours</span></header><div class="hours" id="hourBars" role="img" aria-label="Plays by hour of day"></div><div class="hours-axis meta"><span>00</span><span>06</span><span>12</span><span>18</span></div></article>
+        <article class="chart"><header><span class="meta">Genre cloud</span><span class="meta">Weighted by plays</span></header><div class="cloud" id="genreCloud"></div></article>
+      </div>
+    </section>
+
+    <nav class="tiles" aria-label="Dig deeper">
+      <a class="tile" href="/music/tracks/"><span class="meta">Library 01</span><strong>Tracks ↗</strong></a>
+      <a class="tile" href="/music/artists/"><span class="meta">Library 02</span><strong>Artists ↗</strong></a>
+      <a class="tile" href="/music/albums/"><span class="meta">Library 03</span><strong>Albums ↗</strong></a>
+      <a class="tile" href="/music/genres/"><span class="meta">Library 04</span><strong>Genres ↗</strong></a>
+      <a class="tile" href="/music/recent/"><span class="meta">Library 05</span><strong>Recent ↗</strong></a>
+    </nav>
+  </main>
+
+  <footer>
+    <span class="footer-title">Still<br>listening.</span>
+    <div class="meta"><span>Powered by Spotify Web API</span><span>Genres: Spotify, MusicBrainz, Last.fm, Discogs, Deezer</span><a href="/">gbonez.org ↑</a></div>
+  </footer>
+</body>
+</html>
