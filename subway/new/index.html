@@ -132,11 +132,6 @@
 
   </main>
 
-  <footer class="foot">
-    <span>Tools just for me to use :)</span>
-    <a href="../">Subway index</a>
-  </footer>
-
   <script src="../../assets/site.js"></script>
   <script>
     const backendUrl = 'https://subway-tracker-production.up.railway.app';
@@ -355,11 +350,6 @@
       stage.classList.remove('run', 'recorded', 'depart');
       formSection.hidden = false;
 
-      lineSelect.value = '';
-      document.getElementById('lineBullet').innerHTML = '';
-      fillStops('');
-      transferBox.checked = false;
-      dateInput.value = todayInNY();
       setMessage('', '');
       lineSelect.focus();
     });
