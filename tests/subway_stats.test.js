@@ -126,6 +126,22 @@ test('groups lines at shared stations omitted from the named complex list', asyn
     assert.deepEqual(groups[0].lines.sort(), ['7', '7X', 'N', 'W']);
 });
 
+test('all-time line groups count every ride while other periods keep individual lines', () => {
+    const page = createPage();
+    page.context.rides = ['1', '2', '3', '4', '5', '6', 'A', 'C', 'E',
+        'B', 'D', 'F', 'M', 'N', 'Q', 'R', 'W', 'L', 'L', '6X']
+        .map(line => ({ line }));
+    page.context.popularLines = [{ line: 'L', ride_count: 2 }, { line: '1', ride_count: 1 }];
+    const allTime = plain(page.run("currentFilter = 'all'; processLineData(popularLines, rides)"));
+    assert.deepEqual(Object.fromEntries(allTime.map(item => [item.line, item.ride_count])), {
+        '1/2/3': 3, '4/5/6': 3, 'A/C/E': 3, 'B/D/F/M': 4,
+        'N/Q/R/W': 4, L: 2, '6X': 1
+    });
+    assert.deepEqual(allTime.slice(0, 2).map(item => item.ride_count), [4, 4]);
+    const monthly = plain(page.run("currentFilter = 'month'; processLineData(popularLines, rides)"));
+    assert.deepEqual(monthly.map(item => [item.line, item.ride_count]), [['L', 2], ['1', 1]]);
+});
+
 test('every station offered by the ride form resolves to one official complex', async () => {
     const page = createPage();
     const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/transfer_stations.json'), 'utf8'));

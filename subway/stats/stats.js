@@ -92,9 +92,7 @@ if (typeof Chart !== 'undefined') {
     Chart.defaults.elements.bar.borderWidth = 0;
     Chart.defaults.elements.arc.borderWidth = 3;
     Chart.defaults.elements.arc.borderColor = chartTheme.panel;
-    Chart.defaults.animation = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-        ? false
-        : { duration: 400 };
+    Chart.defaults.animation = false;
 
     Object.assign(Chart.defaults.plugins.tooltip, {
         backgroundColor: chartTheme.paper,
@@ -183,21 +181,23 @@ const lineBullets = {
         const ds = chart.data.datasets[0];
         const ctx = chart.ctx;
         chart.getDatasetMeta(0).data.forEach((bar, i) => {
-            const label = String(chart.data.labels[i]);
+            const labels = String(chart.data.labels[i]).split('/');
             const fill = ds.backgroundColor[i];
-            const size = label.length === 1 ? 12 : label.length === 2 ? 10 : 8;
-            const cx = chart.chartArea.left - 18;
-            ctx.save();
-            ctx.beginPath();
-            ctx.arc(cx, bar.y, 11, 0, Math.PI * 2);
-            ctx.fillStyle = fill;
-            ctx.fill();
-            ctx.fillStyle = contrastText(fill);
-            ctx.font = `700 ${size}px ${chartTheme.sans}`;
-            ctx.textAlign = 'center';
-            ctx.textBaseline = 'middle';
-            ctx.fillText(label, cx, bar.y + 0.5);
-            ctx.restore();
+            labels.forEach((label, index) => {
+                const size = label.length === 1 ? 12 : label.length === 2 ? 10 : 8;
+                const cx = chart.chartArea.left - 18 - (labels.length - index - 1) * 24;
+                ctx.save();
+                ctx.beginPath();
+                ctx.arc(cx, bar.y, 11, 0, Math.PI * 2);
+                ctx.fillStyle = fill;
+                ctx.fill();
+                ctx.fillStyle = contrastText(fill);
+                ctx.font = `700 ${size}px ${chartTheme.sans}`;
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText(label, cx, bar.y + 0.5);
+                ctx.restore();
+            });
         });
     }
 };
@@ -377,8 +377,20 @@ function consolidateStopsByLines(stopData) {
     return result;
 }
 
-// Consolidate line data and get colors
-function processLineData(lineData) {
+function processLineData(lineData, rides) {
+    if (currentFilter === 'all') {
+        const groups = [['1', '2', '3'], ['4', '5', '6'], ['A', 'C', 'E'],
+            ['B', 'D', 'F', 'M'], ['N', 'Q', 'R', 'W']];
+        const counts = new Map();
+        rides.forEach(ride => {
+            if (!ride.line) return;
+            const group = groups.find(lines => lines.includes(ride.line));
+            const line = group ? group.join('/') : ride.line;
+            if (!counts.has(line)) counts.set(line, { line, ride_count: 0, color: getMTAColor(ride.line) });
+            counts.get(line).ride_count++;
+        });
+        return [...counts.values()].sort((a, b) => b.ride_count - a.ride_count);
+    }
     return lineData.map(item => ({
         ...item,
         color: getMTAColor(item.line)
@@ -608,7 +620,7 @@ async function loadAllData() {
         console.log('🎨 Starting chart updates...');
         updateVisitedStopsChart(visitedStops);
         updateTransferStopsChart(transferStops);
-        updatePopularLinesChart(popularLines);
+        updatePopularLinesChart(popularLines, ridesArray);
         updateBoroughChart(ridesArray);
         updateRidesOverTimeChart(ridesArray);
         console.log('🎨 Chart updates completed');
@@ -991,7 +1003,7 @@ function updateBoroughChart(rides) {
 }
 
 // Update popular lines chart
-function updatePopularLinesChart(data) {
+function updatePopularLinesChart(data, rides) {
     const chartElement = document.getElementById('popularLinesChart');
     if (!chartElement) {
         console.error('❌ popularLinesChart element not found after ensureCanvasElements');
@@ -1015,7 +1027,7 @@ function updatePopularLinesChart(data) {
     }
 
     // Process line data to add colors
-    const processedData = processLineData(data);
+    const processedData = processLineData(data, rides);
     const top10Data = processedData.slice(0, 10);
 
     const ctx = chartElement.getContext('2d');
@@ -1043,12 +1055,12 @@ function updatePopularLinesChart(data) {
             indexAxis: 'y',
             responsive: true,
             maintainAspectRatio: false,
-            layout: { padding: { left: 34, right: 8 } },
+            layout: { padding: { left: currentFilter === 'all' ? 106 : 34, right: 8 } },
             plugins: {
                 legend: { display: false },
                 tooltip: {
                     callbacks: {
-                        title: items => `Line ${items[0].label}`,
+                        title: items => `${items[0].label.includes('/') ? 'Lines' : 'Line'} ${items[0].label}`,
                         label: context => `Rides: ${context.parsed.x}`
                     }
                 }
