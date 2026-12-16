@@ -7,19 +7,24 @@ let currentFilter = 'all';
 let charts = {};
 let customStartDate = null;
 let customEndDate = null;
+let latestLoad = 0;
 
-// Get current EST date
-function getESTDate() {
-    const now = new Date();
-    const estOffset = -5 * 60; // EST is UTC-5 (in minutes)
-    const estDate = new Date(now.getTime() + (estOffset - now.getTimezoneOffset()) * 60000);
-    return estDate;
+// Represent New York calendar dates at UTC midnight so they do not shift by browser time zone.
+function getNewYorkDate() {
+    const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+    }).formatToParts(new Date());
+    const value = type => Number(parts.find(part => part.type === type).value);
+    return new Date(Date.UTC(value('year'), value('month') - 1, value('day')));
 }
 
 // Format date for display
 function formatDateForDisplay(date) {
     return date.toLocaleDateString('en-US', {
-        timeZone: 'America/New_York',
+        timeZone: 'UTC',
         month: 'short',
         day: 'numeric',
         year: '2-digit'
@@ -35,12 +40,12 @@ function formatDateRange(startDate, endDate, filterType) {
             return `Weekly: ${formatDateForDisplay(startDate)} - ${formatDateForDisplay(endDate)}`;
         case 'month':
             return `Monthly: ${endDate.toLocaleDateString('en-US', {
-                timeZone: 'America/New_York',
+                timeZone: 'UTC',
                 month: 'long',
                 year: '2-digit'
             })}`;
         case 'year':
-            return `Yearly: ${endDate.getFullYear()}`;
+            return `Yearly: ${endDate.getUTCFullYear()}`;
         case 'custom':
             return `Custom: ${formatDateForDisplay(startDate)} - ${formatDateForDisplay(endDate)}`;
         default:
@@ -556,9 +561,9 @@ function setupCustomDateRange() {
     const cancelButton = document.getElementById('cancelCustomRange');
 
     // Set default dates (last 30 days)
-    const today = getESTDate();
+    const today = getNewYorkDate();
     const thirtyDaysAgo = new Date(today);
-    thirtyDaysAgo.setDate(thirtyDaysAgo.getDate() - 30);
+    thirtyDaysAgo.setUTCDate(thirtyDaysAgo.getUTCDate() - 30);
 
     startDateInput.value = thirtyDaysAgo.toISOString().split('T')[0];
     endDateInput.value = today.toISOString().split('T')[0];
@@ -606,13 +611,12 @@ function getDateFilter() {
         };
     }
 
-    const now = getESTDate();
+    const now = getNewYorkDate();
     let start;
 
     switch (currentFilter) {
         case 'day':
             start = new Date(now);
-            start.setHours(0, 0, 0, 0);
             return {
                 start: start.toISOString().split('T')[0],
                 end: now.toISOString().split('T')[0]
@@ -621,23 +625,22 @@ function getDateFilter() {
             start = new Date(now);
             // Get start of current week (Sunday = 0, Monday = 1, etc.)
             // In the US, week typically starts on Sunday, so we'll use that
-            const dayOfWeek = start.getDay(); // 0 = Sunday, 1 = Monday, etc.
-            start.setDate(start.getDate() - dayOfWeek);
-            start.setHours(0, 0, 0, 0);
+            const dayOfWeek = start.getUTCDay(); // 0 = Sunday, 1 = Monday, etc.
+            start.setUTCDate(start.getUTCDate() - dayOfWeek);
             return {
                 start: start.toISOString().split('T')[0],
                 end: now.toISOString().split('T')[0]
             };
         case 'month':
             // First day of the current calendar month
-            start = new Date(now.getFullYear(), now.getMonth(), 1);
+            start = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1));
             return {
                 start: start.toISOString().split('T')[0],
                 end: now.toISOString().split('T')[0]
             };
         case 'year':
             // First day of the current calendar year
-            start = new Date(now.getFullYear(), 0, 1);
+            start = new Date(Date.UTC(now.getUTCFullYear(), 0, 1));
             return {
                 start: start.toISOString().split('T')[0],
                 end: now.toISOString().split('T')[0]
@@ -650,6 +653,7 @@ function getDateFilter() {
 
 // Load all data and update charts
 async function loadAllData() {
+    const loadId = ++latestLoad;
     try {
         showLoading();
         const dateFilter = getDateFilter();
@@ -725,6 +729,7 @@ async function loadAllData() {
         const visitedStops = await visitedResponse.json();
         const transferStops = await transfersResponse.json();
         const popularLines = await linesResponse.json();
+        if (loadId !== latestLoad) return;
 
         console.log('✅ Data loaded successfully:', {
             rides: rides.rides ? rides.rides.length : 'N/A',
@@ -752,6 +757,7 @@ async function loadAllData() {
         console.log('🎨 Chart updates completed');
 
     } catch (error) {
+        if (loadId !== latestLoad) return;
         console.error('❌ Error loading data:', error);
         console.error('❌ Error details:', {
             name: error.name,
@@ -769,6 +775,8 @@ async function loadAllData() {
 }
 
 function showLoading() {
+    Object.values(charts).forEach(chart => chart.destroy());
+    charts = {};
     document.querySelectorAll('.chart-wrapper').forEach(wrapper => {
         wrapper.innerHTML = '<div class="loading">Loading data...</div>';
     });
@@ -1254,12 +1262,10 @@ function updateRidesOverTimeChart(rides) {
     // Group rides based on current filter
     if (currentFilter === 'all' || currentFilter === 'custom') {
         chartTitle = 'Cumulative Monthly Rides';
-        const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-
         rides.forEach(ride => {
-            const date = new Date(ride.date || ride.created_at);
-            const year = date.getFullYear();
-            const monthIdx = date.getMonth();
+            const date = new Date((ride.date || ride.created_at).slice(0, 10) + 'T00:00:00Z');
+            const year = date.getUTCFullYear();
+            const monthIdx = date.getUTCMonth();
             if (!perYearData[year]) {
                 perYearData[year] = new Array(12).fill(0);
             }
@@ -1269,17 +1275,13 @@ function updateRidesOverTimeChart(rides) {
         // Show weekly data (first date of week starting Monday)
         chartTitle = 'Weekly Rides';
         rides.forEach(ride => {
-            const date = new Date(ride.date || ride.created_at);
+            const date = new Date((ride.date || ride.created_at).slice(0, 10) + 'T00:00:00Z');
             // Get Monday of the week
-            const dayOfWeek = date.getDay();
+            const dayOfWeek = date.getUTCDay();
             const monday = new Date(date);
-            monday.setDate(date.getDate() - (dayOfWeek === 0 ? 6 : dayOfWeek - 1));
+            monday.setUTCDate(date.getUTCDate() - (dayOfWeek === 0 ? 6 : dayOfWeek - 1));
 
-            const weekKey = monday.toLocaleDateString('en-US', {
-                month: 'numeric',
-                day: 'numeric',
-                timeZone: 'America/New_York'
-            });
+            const weekKey = monday.toISOString().slice(0, 10);
             groupedData[weekKey] = (groupedData[weekKey] || 0) + 1;
         });
     } else if (currentFilter === 'week') {
@@ -1287,8 +1289,8 @@ function updateRidesOverTimeChart(rides) {
         chartTitle = 'Daily Rides';
         const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
         rides.forEach(ride => {
-            const date = new Date(ride.date || ride.created_at);
-            const dayKey = dayNames[date.getDay()];
+            const date = new Date((ride.date || ride.created_at).slice(0, 10) + 'T00:00:00Z');
+            const dayKey = dayNames[date.getUTCDay()];
             groupedData[dayKey] = (groupedData[dayKey] || 0) + 1;
         });
 
@@ -1302,8 +1304,8 @@ function updateRidesOverTimeChart(rides) {
         chartTitle = 'Monthly Rides This Year';
         const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
         rides.forEach(ride => {
-            const date = new Date(ride.date || ride.created_at);
-            const monthKey = monthNames[date.getMonth()];
+            const date = new Date((ride.date || ride.created_at).slice(0, 10) + 'T00:00:00Z');
+            const monthKey = monthNames[date.getUTCMonth()];
             groupedData[monthKey] = (groupedData[monthKey] || 0) + 1;
         });
 
@@ -1372,7 +1374,7 @@ function updateRidesOverTimeChart(rides) {
     // ── All other filters: single-dataset bar chart ──────────────────────────
     let labels, values;
     if (currentFilter === 'week') {
-        const dayOrder = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+        const dayOrder = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
         labels = dayOrder;
         values = dayOrder.map(day => groupedData[day] || 0);
     } else if (currentFilter === 'year') {
@@ -1380,15 +1382,13 @@ function updateRidesOverTimeChart(rides) {
         labels = monthOrder;
         values = monthOrder.map(month => groupedData[month] || 0);
     } else {
-        // Sort chronologically for weekly (month filter) view — MM/DD format
-        labels = Object.keys(groupedData).sort((a, b) => {
-            const [monthA, dayA] = a.split('/').map(Number);
-            const [monthB, dayB] = b.split('/').map(Number);
-            const dateA = new Date(new Date().getFullYear(), monthA - 1, dayA);
-            const dateB = new Date(new Date().getFullYear(), monthB - 1, dayB);
-            return dateA - dateB;
-        });
-        values = labels.map(label => groupedData[label]);
+        const weekKeys = Object.keys(groupedData).sort();
+        labels = weekKeys.map(key => new Date(key).toLocaleDateString('en-US', {
+            month: 'numeric',
+            day: 'numeric',
+            timeZone: 'UTC'
+        }));
+        values = weekKeys.map(key => groupedData[key]);
     }
 
     charts.ridesOverTime = new Chart(ctx, {
