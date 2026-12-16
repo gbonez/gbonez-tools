@@ -210,9 +210,9 @@ async def parse_url(request: UrlParseRequest):
 async def get_rides(
     page: int = 1,
     per_page: int = 20,
-    since: Optional[str] = Query(None),
-    start: Optional[str] = Query(None),
-    end: Optional[str] = Query(None),
+    since: Optional[date] = Query(None),
+    start: Optional[date] = Query(None),
+    end: Optional[date] = Query(None),
     db: Session = Depends(get_db)
 ):
     """Get paginated list of rides"""
@@ -366,9 +366,9 @@ async def export_rides_csv(db: Session = Depends(get_db)):
 # STATISTICS ENDPOINTS
 # -------------------------------
 async def get_visited_stops_stats(
-    since: Optional[str] = Query(None),
-    start: Optional[str] = Query(None), 
-    end: Optional[str] = Query(None),
+    since: Optional[date] = Query(None),
+    start: Optional[date] = Query(None),
+    end: Optional[date] = Query(None),
     db: Session = Depends(get_db)
 ):
     """Get most visited stops statistics"""
@@ -421,9 +421,9 @@ async def get_visited_stops_stats(
         raise HTTPException(status_code=500, detail=f"Failed to get visited stops stats: {str(e)}")
 
 async def get_transfer_stops_stats(
-    since: Optional[str] = Query(None),
-    start: Optional[str] = Query(None),
-    end: Optional[str] = Query(None), 
+    since: Optional[date] = Query(None),
+    start: Optional[date] = Query(None),
+    end: Optional[date] = Query(None),
     db: Session = Depends(get_db)
 ):
     """Get most transferred at stops statistics"""
@@ -452,9 +452,9 @@ async def get_transfer_stops_stats(
         raise HTTPException(status_code=500, detail=f"Failed to get transfer stops stats: {str(e)}")
 
 async def get_popular_lines_stats(
-    since: Optional[str] = Query(None),
-    start: Optional[str] = Query(None),
-    end: Optional[str] = Query(None),
+    since: Optional[date] = Query(None),
+    start: Optional[date] = Query(None),
+    end: Optional[date] = Query(None),
     db: Session = Depends(get_db)
 ):
     """Get most popular lines statistics"""
