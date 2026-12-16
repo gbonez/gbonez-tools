@@ -378,9 +378,9 @@ function consolidateStopsByLines(stopData) {
 }
 
 function processLineData(lineData, rides) {
-    if (currentFilter === 'all') {
+    if (currentFilter === 'all' || currentFilter === 'year') {
         const groups = [['1', '2', '3'], ['4', '5', '6'], ['A', 'C', 'E'],
-            ['B', 'D', 'F', 'M'], ['N', 'Q', 'R', 'W']];
+            ['B', 'D', 'F', 'M'], ['N', 'Q', 'R', 'W'], ['J', 'Z']];
         const counts = new Map();
         rides.forEach(ride => {
             if (!ride.line) return;
@@ -1055,7 +1055,7 @@ function updatePopularLinesChart(data, rides) {
             indexAxis: 'y',
             responsive: true,
             maintainAspectRatio: false,
-            layout: { padding: { left: currentFilter === 'all' ? 106 : 34, right: 8 } },
+            layout: { padding: { left: currentFilter === 'all' || currentFilter === 'year' ? 106 : 34, right: 8 } },
             plugins: {
                 legend: { display: false },
                 tooltip: {
