@@ -1,466 +1,7516 @@
 {
-    "14th Street/Union Square": {
-        "complex_name": "Union Square",
-        "station_names": [
-            "14 St",
-            "14 St-Union Sq",
-            "14th Street–Union Square",
-            "Union Square",
-            "6 Ave",
-            "Sixth Avenue",
-            "8 Ave",
-            "Eighth Avenue"
-        ],
-        "lines": [
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "L",
-            "N",
-            "Q",
-            "R",
-            "W"
-        ],
-        "description": "Major transfer complex connecting IRT Broadway–Seventh Avenue Line, IRT Lexington Avenue Line, BMT Broadway Line, and BMT Canarsie Line"
+  "source": {
+    "stations": "https://data.ny.gov/resource/39hk-dx4f.json?$limit=5000",
+    "complexes": "https://data.ny.gov/resource/4ta5-wz5s.json?$limit=5000",
+    "schedule": "https://rrgtfsfeeds.s3.amazonaws.com/gtfs_subway.zip",
+    "schedule_version": "20261028-fall-2026-pick-with-long-term-supplements"
+  },
+  "complexes": {
+    "601": "14 St/6 Av",
+    "602": "14 St-Union Sq",
+    "603": "149 St-Hostos",
+    "604": "161 St-Yankee Stadium",
+    "605": "168 St-Washington Hts",
+    "606": "Court Sq-23 St",
+    "607": "34 St-Herald Sq",
+    "608": "4 Av-9 St",
+    "609": "42 St-Bryant Pk/5 Av",
+    "610": "Grand Central-42 St",
+    "611": "Times Sq-42 St/Port Authority Bus Terminal",
+    "612": "Lexington Av/51-53 Sts",
+    "613": "Lexington Av/59 St",
+    "614": "59 St-Columbus Circle",
+    "615": "62 St/New Utrecht Av",
+    "616": "Jackson Hts-Roosevelt Av/74 St-Broadway",
+    "617": "Atlantic Av-Barclays Ctr",
+    "618": "14 St/8 Av",
+    "619": "Broadway-Lafayette St/Bleecker St",
+    "620": "Borough Hall/Court St",
+    "621": "Broadway Junction",
+    "622": "Brooklyn Bridge-City Hall/Chambers St",
+    "623": "Canal St",
+    "624": "Chambers St/WTC/Park Place/Cortlandt St",
+    "625": "Delancey St-Essex St",
+    "626": "Franklin Av-Medgar Evers College/Botanic Garden",
+    "627": "Franklin Av",
+    "628": "Fulton St",
+    "629": "Metropolitan Av/Lorimer St",
+    "630": "Myrtle-Wyckoff Avs",
+    "635": "Whitehall St-South Ferry",
+    "636": "Jay St-MetroTech"
+  },
+  "stations": [
+    {
+      "id": "101",
+      "name": "Van Cortlandt Park-242 St",
+      "display": "Van Cortlandt Park-242 St",
+      "borough": "The Bronx",
+      "complex_id": "293",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "Van Cortlandt Park-242 St"
+      ],
+      "historical_lines": []
     },
-    "Times Square–42nd Street": {
-        "complex_name": "Times Square–42nd Street",
-        "station_names": [
-            "Times Sq-42 St",
-            "Times Square–42nd Street",
-            "Times Square",
-            "42nd Street–Port Authority Bus Terminal",
-            "Port Authority Bus Terminal"
-        ],
-        "lines": [
-            "1",
-            "2",
-            "3",
-            "7",
-            "N",
-            "Q",
-            "R",
-            "W",
-            "S",
-            "A",
-            "C",
-            "E"
-        ],
-        "description": "Busiest station complex in the system"
+    {
+      "id": "103",
+      "name": "238 St",
+      "display": "238 St",
+      "borough": "The Bronx",
+      "complex_id": "294",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "238 St"
+      ],
+      "historical_lines": []
     },
-    "Grand Central–42nd Street": {
-        "complex_name": "Grand Central–42nd Street",
-        "station_names": [
-            "Grand Central-42 St",
-            "Grand Central–42nd Street",
-            "Grand Central",
-            "42nd Street–Bryant Park",
-            "Fifth Avenue"
-        ],
-        "lines": [
-            "4",
-            "5",
-            "6",
-            "7",
-            "S",
-            "B",
-            "D",
-            "F",
-            "M"
-        ],
-        "description": "Major hub connecting IRT Lexington Avenue Line, IRT Flushing Line, IRT 42nd Street Shuttle, and IND Sixth Avenue Line"
+    {
+      "id": "104",
+      "name": "231 St",
+      "display": "231 St",
+      "borough": "The Bronx",
+      "complex_id": "295",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "231 St"
+      ],
+      "historical_lines": []
     },
-    "34th Street–Herald Square": {
-        "complex_name": "34th Street–Herald Square",
-        "station_names": [
-            "34 St-Herald Sq",
-            "34th Street–Herald Square",
-            "34 St-Penn Station"
-        ],
-        "lines": [
-            "1",
-            "2",
-            "3",
-            "A",
-            "C",
-            "E",
-            "B",
-            "D",
-            "F",
-            "M",
-            "N",
-            "Q",
-            "R",
-            "W"
-        ],
-        "description": "Transfer between BMT Broadway Line and IND Sixth Avenue Line, plus nearby Penn Station"
+    {
+      "id": "106",
+      "name": "Marble Hill-225 St",
+      "display": "Marble Hill-225 St",
+      "borough": "Manhattan",
+      "complex_id": "296",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "Marble Hill-225 St"
+      ],
+      "historical_lines": []
     },
-    "59th Street–Columbus Circle": {
-        "complex_name": "59th Street–Columbus Circle",
-        "station_names": [
-            "59 St-Columbus Circle",
-            "59th Street–Columbus Circle",
-            "59 St"
-        ],
-        "lines": [
-            "1",
-            "2",
-            "A",
-            "B",
-            "C",
-            "D"
-        ],
-        "description": "IRT Broadway–Seventh Avenue Line and IND Eighth Avenue Line transfer"
+    {
+      "id": "107",
+      "name": "215 St",
+      "display": "215 St",
+      "borough": "Manhattan",
+      "complex_id": "297",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "215 St"
+      ],
+      "historical_lines": []
     },
-    "Lexington Avenue/59th Street": {
-        "complex_name": "Lexington Avenue/59th Street",
-        "station_names": [
-            "Lexington Ave/59 St",
-            "Lexington Avenue/59th Street",
-            "59 St",
-            "Lexington Ave-59 St",
-            "Lexington Avenue–59th Street",
-            "5 Ave/59 St",
-            "Lexington Avenue–63rd Street"
-        ],
-        "lines": [
-            "4",
-            "5",
-            "6",
-            "N",
-            "R",
-            "W",
-            "F",
-            "Q"
-        ],
-        "description": "Complex transfer between multiple lines at 59th-63rd Streets"
+    {
+      "id": "108",
+      "name": "207 St",
+      "display": "207 St",
+      "borough": "Manhattan",
+      "complex_id": "298",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "207 St"
+      ],
+      "historical_lines": []
     },
-    "Canal Street": {
-        "complex_name": "Canal Street",
-        "station_names": [
-            "Canal St"
-        ],
-        "lines": [
-            "1",
-            "6",
-            "J",
-            "Z",
-            "N",
-            "Q",
-            "R",
-            "W"
-        ],
-        "description": "Multiple Canal Street stations connected by passageways"
+    {
+      "id": "109",
+      "name": "Dyckman St",
+      "display": "Dyckman St",
+      "borough": "Manhattan",
+      "complex_id": "299",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "Dyckman St"
+      ],
+      "historical_lines": []
     },
-    "Fulton Street": {
-        "complex_name": "Fulton Street",
-        "station_names": [
-            "Fulton St"
-        ],
-        "lines": [
-            "2",
-            "3",
-            "4",
-            "5",
-            "A",
-            "C",
-            "J",
-            "Z"
-        ],
-        "description": "Major downtown transfer hub at Fulton Center"
+    {
+      "id": "110",
+      "name": "191 St",
+      "display": "191 St",
+      "borough": "Manhattan",
+      "complex_id": "300",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "191 St"
+      ],
+      "historical_lines": []
     },
-    "Brooklyn Bridge–City Hall/Chambers Street": {
-        "complex_name": "Brooklyn Bridge–City Hall",
-        "station_names": [
-            "Brooklyn Bridge-City Hall",
-            "Chambers St"
-        ],
-        "lines": [
-            "4",
-            "5",
-            "6",
-            "J",
-            "Z"
-        ],
-        "description": "IRT Lexington Avenue Line and BMT Nassau Street Line connection"
+    {
+      "id": "111",
+      "name": "181 St",
+      "display": "181 St",
+      "borough": "Manhattan",
+      "complex_id": "301",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "181 St"
+      ],
+      "historical_lines": []
     },
-    "West 4th Street–Washington Square": {
-        "complex_name": "West 4th Street–Washington Square",
-        "station_names": [
-            "W 4 St-Wash Sq"
-        ],
-        "lines": [
-            "A",
-            "B",
-            "C",
-            "D",
-            "E",
-            "F",
-            "M"
-        ],
-        "description": "IND Sixth Avenue Line and IND Eighth Avenue Line transfer"
+    {
+      "id": "112",
+      "name": "168 St-Washington Hts",
+      "display": "168 St-Washington Hts",
+      "borough": "Manhattan",
+      "complex_id": "605",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "168 St-Washington Hts"
+      ],
+      "historical_lines": []
     },
-    "Atlantic Avenue–Barclays Center": {
-        "complex_name": "Atlantic Avenue–Barclays Center",
-        "station_names": [
-            "Atlantic Ave-Barclays Ctr"
-        ],
-        "lines": [
-            "2",
-            "3",
-            "4",
-            "5",
-            "B",
-            "D",
-            "N",
-            "Q",
-            "R",
-            "W"
-        ],
-        "description": "Major Brooklyn transfer hub"
+    {
+      "id": "113",
+      "name": "157 St",
+      "display": "157 St",
+      "borough": "Manhattan",
+      "complex_id": "303",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "157 St"
+      ],
+      "historical_lines": []
     },
-    "Borough Hall/Court Street": {
-        "complex_name": "Borough Hall",
-        "station_names": [
-            "Borough Hall",
-            "Court St"
-        ],
-        "lines": [
-            "2",
-            "3",
-            "4",
-            "5",
-            "N",
-            "R",
-            "W"
-        ],
-        "description": "Brooklyn transfer between IRT and BMT lines"
+    {
+      "id": "114",
+      "name": "145 St",
+      "display": "145 St",
+      "borough": "Manhattan",
+      "complex_id": "304",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "145 St"
+      ],
+      "historical_lines": []
     },
-    "DeKalb Avenue": {
-        "complex_name": "DeKalb Avenue",
-        "station_names": [
-            "DeKalb Ave"
-        ],
-        "lines": [
-            "B",
-            "D",
-            "N",
-            "Q",
-            "R",
-            "W"
-        ],
-        "description": "Cross-platform interchange between BMT Fourth Avenue Line and BMT Brighton Line"
+    {
+      "id": "115",
+      "name": "137 St-City College",
+      "display": "137 St-City College",
+      "borough": "Manhattan",
+      "complex_id": "305",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "137 St-City College"
+      ],
+      "historical_lines": []
     },
-    "Jay Street–MetroTech": {
-        "complex_name": "Jay Street–MetroTech",
-        "station_names": [
-            "Jay St-MetroTech"
-        ],
-        "lines": [
-            "A",
-            "C",
-            "F",
-            "N",
-            "R",
-            "W"
-        ],
-        "description": "Multi-line complex in Downtown Brooklyn"
+    {
+      "id": "116",
+      "name": "125 St",
+      "display": "125 St",
+      "borough": "Manhattan",
+      "complex_id": "306",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "125 St"
+      ],
+      "historical_lines": []
     },
-    "Hoyt–Schermerhorn Streets": {
-        "complex_name": "Hoyt–Schermerhorn Streets",
-        "station_names": [
-            "Hoyt-Schermerhorn Sts"
-        ],
-        "lines": [
-            "A",
-            "C",
-            "G"
-        ],
-        "description": "Cross-platform interchange between IND lines"
+    {
+      "id": "117",
+      "name": "116 St-Columbia University",
+      "display": "116 St-Columbia University",
+      "borough": "Manhattan",
+      "complex_id": "307",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "116 St-Columbia University"
+      ],
+      "historical_lines": []
     },
-    "Broadway Junction": {
-        "complex_name": "Broadway Junction",
-        "station_names": [
-            "Broadway Junction"
-        ],
-        "lines": [
-            "A",
-            "C",
-            "J",
-            "Z",
-            "L"
-        ],
-        "description": "Major transfer point in Brooklyn"
+    {
+      "id": "118",
+      "name": "Cathedral Pkwy (110 St)",
+      "display": "Cathedral Pkwy (110 St)",
+      "borough": "Manhattan",
+      "complex_id": "308",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "Cathedral Pkwy (110 St)"
+      ],
+      "historical_lines": []
     },
-    "Coney Island–Stillwell Avenue": {
-        "complex_name": "Coney Island–Stillwell Avenue",
-        "station_names": [
-            "Coney Island-Stillwell Ave"
-        ],
-        "lines": [
-            "D",
-            "F",
-            "N",
-            "Q"
-        ],
-        "description": "Terminal complex serving four lines"
+    {
+      "id": "119",
+      "name": "103 St",
+      "display": "103 St",
+      "borough": "Manhattan",
+      "complex_id": "309",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "103 St"
+      ],
+      "historical_lines": []
     },
-    "Franklin Avenue": {
-        "complex_name": "Franklin Avenue",
-        "station_names": [
-            "Franklin Ave",
-            "Franklin Avenue–Fulton Street",
-            "Franklin Avenue–Medgar Evers College",
-            "Botanic Garden"
-        ],
-        "lines": [
-            "2",
-            "3",
-            "4",
-            "5",
-            "A",
-            "C",
-            "S"
-        ],
-        "description": "Multiple Franklin Avenue stations and connections"
+    {
+      "id": "120",
+      "name": "96 St",
+      "display": "96 St",
+      "borough": "Manhattan",
+      "complex_id": "310",
+      "lines": [
+        "1",
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "96 St"
+      ],
+      "historical_lines": []
     },
-    "Court Square": {
-        "complex_name": "Court Square",
-        "station_names": [
-            "Court Sq",
-            "Court Sq-23 St"
-        ],
-        "lines": [
-            "7",
-            "E",
-            "M",
-            "G"
-        ],
-        "description": "Queens transfer complex"
+    {
+      "id": "121",
+      "name": "86 St",
+      "display": "86 St",
+      "borough": "Manhattan",
+      "complex_id": "311",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "86 St"
+      ],
+      "historical_lines": []
     },
-    "Jackson Heights–Roosevelt Avenue": {
-        "complex_name": "Jackson Heights–Roosevelt Avenue",
-        "station_names": [
-            "Jackson Hts-Roosevelt Ave",
-            "74 St-Broadway"
-        ],
-        "lines": [
-            "7",
-            "E",
-            "F",
-            "M",
-            "R"
-        ],
-        "description": "Major Queens transfer hub"
+    {
+      "id": "122",
+      "name": "79 St",
+      "display": "79 St",
+      "borough": "Manhattan",
+      "complex_id": "312",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "79 St"
+      ],
+      "historical_lines": []
     },
-    "Queensboro Plaza": {
-        "complex_name": "Queensboro Plaza",
-        "station_names": [
-            "Queensboro Plaza"
-        ],
-        "lines": [
-            "7",
-            "N",
-            "W"
-        ],
-        "description": "Cross-platform interchange between BMT Astoria Line and IRT Flushing Line"
+    {
+      "id": "123",
+      "name": "72 St",
+      "display": "72 St",
+      "borough": "Manhattan",
+      "complex_id": "313",
+      "lines": [
+        "1",
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "72 St"
+      ],
+      "historical_lines": []
     },
-    "Jamaica Center": {
-        "complex_name": "Jamaica Center",
-        "station_names": [
-            "Jamaica Center-Parsons/Archer"
-        ],
-        "lines": [
-            "E",
-            "J",
-            "Z"
-        ],
-        "description": "Two-level terminal complex"
+    {
+      "id": "124",
+      "name": "66 St-Lincoln Center",
+      "display": "66 St-Lincoln Center",
+      "borough": "Manhattan",
+      "complex_id": "314",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "66 St-Lincoln Center"
+      ],
+      "historical_lines": []
     },
-    "Sutphin Boulevard–Archer Avenue": {
-        "complex_name": "Sutphin Boulevard–Archer Avenue",
-        "station_names": [
-            "Sutphin Blvd-Archer Ave-JFK Airport"
-        ],
-        "lines": [
-            "E",
-            "J",
-            "Z"
-        ],
-        "description": "Two-level station with JFK AirTrain connection"
+    {
+      "id": "125",
+      "name": "59 St-Columbus Circle",
+      "display": "59 St-Columbus Circle",
+      "borough": "Manhattan",
+      "complex_id": "614",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "59 St-Columbus Circle"
+      ],
+      "historical_lines": []
     },
-    "149th Street–Grand Concourse": {
-        "complex_name": "149th Street–Grand Concourse",
-        "station_names": [
-            "149 St-Grand Concourse"
-        ],
-        "lines": [
-            "2",
-            "4",
-            "5"
-        ],
-        "description": "Bronx transfer between IRT Jerome Avenue Line and IRT White Plains Road Line"
+    {
+      "id": "126",
+      "name": "50 St",
+      "display": "50 St",
+      "borough": "Manhattan",
+      "complex_id": "316",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "50 St"
+      ],
+      "historical_lines": []
     },
-    "161st Street–Yankee Stadium": {
-        "complex_name": "161st Street–Yankee Stadium",
-        "station_names": [
-            "161 St-Yankee Stadium"
-        ],
-        "lines": [
-            "4",
-            "B",
-            "D"
-        ],
-        "description": "Transfer between IRT Jerome Avenue Line and IND Concourse Line"
+    {
+      "id": "127",
+      "name": "Times Sq-42 St",
+      "display": "Times Sq-42 St",
+      "borough": "Manhattan",
+      "complex_id": "611",
+      "lines": [
+        "1",
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "Times Sq-42 St"
+      ],
+      "historical_lines": []
     },
-    "125th Street": {
-        "complex_name": "125th Street",
-        "station_names": [
-            "125 St"
-        ],
-        "lines": [
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "A",
-            "B",
-            "C",
-            "D"
-        ],
-        "description": "Major Harlem transfer point across multiple lines"
+    {
+      "id": "128",
+      "name": "34 St-Penn Station",
+      "display": "34 St-Penn Station",
+      "borough": "Manhattan",
+      "complex_id": "318",
+      "lines": [
+        "1",
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "34 St-Penn Station"
+      ],
+      "historical_lines": []
     },
-    "168th Street": {
-        "complex_name": "168th Street",
-        "station_names": [
-            "168 St",
-            "168 St-Washington Hts"
-        ],
-        "lines": [
-            "1",
-            "A",
-            "C"
-        ],
-        "description": "Washington Heights transfer"
+    {
+      "id": "129",
+      "name": "28 St",
+      "display": "28 St",
+      "borough": "Manhattan",
+      "complex_id": "319",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "28 St"
+      ],
+      "historical_lines": []
     },
-    "145th Street": {
-        "complex_name": "145th Street",
-        "station_names": [
-            "145 St"
-        ],
-        "lines": [
-            "1",
-            "3",
-            "A",
-            "B",
-            "C",
-            "D"
-        ],
-        "description": "Transfer between IND Eighth Avenue Line and IND Concourse Line"
+    {
+      "id": "130",
+      "name": "23 St",
+      "display": "23 St",
+      "borough": "Manhattan",
+      "complex_id": "320",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "23 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "131",
+      "name": "18 St",
+      "display": "18 St",
+      "borough": "Manhattan",
+      "complex_id": "321",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "18 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "132",
+      "name": "14 St",
+      "display": "14 St",
+      "borough": "Manhattan",
+      "complex_id": "601",
+      "lines": [
+        "1",
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "14 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "133",
+      "name": "Christopher St-Stonewall",
+      "display": "Christopher St-Stonewall",
+      "borough": "Manhattan",
+      "complex_id": "323",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "Christopher St-Stonewall"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "134",
+      "name": "Houston St",
+      "display": "Houston St",
+      "borough": "Manhattan",
+      "complex_id": "324",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "Houston St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "135",
+      "name": "Canal St",
+      "display": "Canal St",
+      "borough": "Manhattan",
+      "complex_id": "325",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "Canal St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "136",
+      "name": "Franklin St",
+      "display": "Franklin St",
+      "borough": "Manhattan",
+      "complex_id": "326",
+      "lines": [
+        "1",
+        "2"
+      ],
+      "aliases": [
+        "Franklin St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "137",
+      "name": "Chambers St",
+      "display": "Chambers St",
+      "borough": "Manhattan",
+      "complex_id": "327",
+      "lines": [
+        "1",
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "Chambers St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "138",
+      "name": "WTC Cortlandt",
+      "display": "WTC Cortlandt",
+      "borough": "Manhattan",
+      "complex_id": "328",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "WTC Cortlandt"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "139",
+      "name": "Rector St",
+      "display": "Rector St",
+      "borough": "Manhattan",
+      "complex_id": "329",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "Rector St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "142",
+      "name": "South Ferry",
+      "display": "South Ferry",
+      "borough": "Manhattan",
+      "complex_id": "635",
+      "lines": [
+        "1"
+      ],
+      "aliases": [
+        "South Ferry"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "201",
+      "name": "Wakefield-241 St",
+      "display": "Wakefield-241 St",
+      "borough": "The Bronx",
+      "complex_id": "416",
+      "lines": [
+        "2"
+      ],
+      "aliases": [
+        "Wakefield-241 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "204",
+      "name": "Nereid Av",
+      "display": "Nereid Ave",
+      "borough": "The Bronx",
+      "complex_id": "417",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Nereid Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "205",
+      "name": "233 St",
+      "display": "233 St",
+      "borough": "The Bronx",
+      "complex_id": "418",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "233 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "206",
+      "name": "225 St",
+      "display": "225 St",
+      "borough": "The Bronx",
+      "complex_id": "419",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "225 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "207",
+      "name": "219 St",
+      "display": "219 St",
+      "borough": "The Bronx",
+      "complex_id": "420",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "219 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "208",
+      "name": "Gun Hill Rd",
+      "display": "Gun Hill Rd (The Bronx, Lenox - White Plains Rd)",
+      "borough": "The Bronx",
+      "complex_id": "421",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Gun Hill Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "209",
+      "name": "Burke Av",
+      "display": "Burke Ave",
+      "borough": "The Bronx",
+      "complex_id": "422",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Burke Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "210",
+      "name": "Allerton Av",
+      "display": "Allerton Ave",
+      "borough": "The Bronx",
+      "complex_id": "423",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Allerton Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "211",
+      "name": "Pelham Pkwy",
+      "display": "Pelham Pkwy (The Bronx, Lenox - White Plains Rd)",
+      "borough": "The Bronx",
+      "complex_id": "424",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Pelham Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "212",
+      "name": "Bronx Park East",
+      "display": "Bronx Park East",
+      "borough": "The Bronx",
+      "complex_id": "425",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Bronx Park East"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "213",
+      "name": "E 180 St",
+      "display": "E 180 St",
+      "borough": "The Bronx",
+      "complex_id": "426",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "E 180 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "214",
+      "name": "West Farms Sq-E Tremont Av",
+      "display": "West Farms Sq-E Tremont Ave",
+      "borough": "The Bronx",
+      "complex_id": "427",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "West Farms Sq-E Tremont Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "215",
+      "name": "174 St",
+      "display": "174 St",
+      "borough": "The Bronx",
+      "complex_id": "428",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "174 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "216",
+      "name": "Freeman St",
+      "display": "Freeman St",
+      "borough": "The Bronx",
+      "complex_id": "429",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Freeman St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "217",
+      "name": "Simpson St",
+      "display": "Simpson St",
+      "borough": "The Bronx",
+      "complex_id": "430",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Simpson St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "218",
+      "name": "Intervale Av",
+      "display": "Intervale Ave",
+      "borough": "The Bronx",
+      "complex_id": "431",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Intervale Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "219",
+      "name": "Prospect Av",
+      "display": "Prospect Ave",
+      "borough": "The Bronx",
+      "complex_id": "432",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Prospect Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "220",
+      "name": "Jackson Av",
+      "display": "Jackson Ave",
+      "borough": "The Bronx",
+      "complex_id": "433",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Jackson Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "221",
+      "name": "3 Av-149 St",
+      "display": "3 Ave-149 St",
+      "borough": "The Bronx",
+      "complex_id": "434",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "3 Ave-149 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "222",
+      "name": "149 St-Hostos",
+      "display": "149 St-Hostos",
+      "borough": "The Bronx",
+      "complex_id": "603",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "149 St-Grand Concourse"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "224",
+      "name": "135 St",
+      "display": "135 St",
+      "borough": "Manhattan",
+      "complex_id": "438",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "135 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "225",
+      "name": "125 St",
+      "display": "125 St",
+      "borough": "Manhattan",
+      "complex_id": "439",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "125 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "226",
+      "name": "116 St",
+      "display": "116 St",
+      "borough": "Manhattan",
+      "complex_id": "440",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "116 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "227",
+      "name": "110 St-Malcolm X Plaza",
+      "display": "110 St-Malcolm X Plaza",
+      "borough": "Manhattan",
+      "complex_id": "441",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "Central Park North (110 St)"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "228",
+      "name": "Park Place",
+      "display": "Park Place",
+      "borough": "Manhattan",
+      "complex_id": "624",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "Park Place"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "229",
+      "name": "Fulton St",
+      "display": "Fulton St",
+      "borough": "Manhattan",
+      "complex_id": "628",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "Fulton St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "230",
+      "name": "Wall St",
+      "display": "Wall St",
+      "borough": "Manhattan",
+      "complex_id": "333",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "Wall St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "231",
+      "name": "Clark St",
+      "display": "Clark St",
+      "borough": "Brooklyn",
+      "complex_id": "334",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "Clark St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "232",
+      "name": "Borough Hall",
+      "display": "Borough Hall",
+      "borough": "Brooklyn",
+      "complex_id": "620",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "Borough Hall"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "233",
+      "name": "Hoyt St",
+      "display": "Hoyt St",
+      "borough": "Brooklyn",
+      "complex_id": "336",
+      "lines": [
+        "2",
+        "3"
+      ],
+      "aliases": [
+        "Hoyt St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "234",
+      "name": "Nevins St",
+      "display": "Nevins St",
+      "borough": "Brooklyn",
+      "complex_id": "337",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Nevins St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "235",
+      "name": "Atlantic Av-Barclays Ctr",
+      "display": "Atlantic Ave-Barclays Ctr",
+      "borough": "Brooklyn",
+      "complex_id": "617",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Atlantic Ave-Barclays Ctr"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "236",
+      "name": "Bergen St",
+      "display": "Bergen St",
+      "borough": "Brooklyn",
+      "complex_id": "339",
+      "lines": [
+        "2",
+        "3",
+        "4"
+      ],
+      "aliases": [
+        "Bergen St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "237",
+      "name": "Grand Army Plaza",
+      "display": "Grand Army Plaza",
+      "borough": "Brooklyn",
+      "complex_id": "340",
+      "lines": [
+        "2",
+        "3",
+        "4"
+      ],
+      "aliases": [
+        "Grand Army Plaza"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "238",
+      "name": "Eastern Pkwy-Brooklyn Museum",
+      "display": "Eastern Pkwy-Brooklyn Museum",
+      "borough": "Brooklyn",
+      "complex_id": "341",
+      "lines": [
+        "2",
+        "3",
+        "4"
+      ],
+      "aliases": [
+        "Eastern Pkwy-Brooklyn Museum"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "239",
+      "name": "Franklin Av-Medgar Evers College",
+      "display": "Franklin Ave-Medgar Evers College",
+      "borough": "Brooklyn",
+      "complex_id": "626",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Franklin Ave-Medgar Evers College"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "241",
+      "name": "President St-Medgar Evers College",
+      "display": "President St-Medgar Evers College",
+      "borough": "Brooklyn",
+      "complex_id": "353",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "President St-Medgar Evers College"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "242",
+      "name": "Sterling St",
+      "display": "Sterling St",
+      "borough": "Brooklyn",
+      "complex_id": "354",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Sterling St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "243",
+      "name": "Winthrop St",
+      "display": "Winthrop St",
+      "borough": "Brooklyn",
+      "complex_id": "355",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Winthrop St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "244",
+      "name": "Church Av",
+      "display": "Church Ave",
+      "borough": "Brooklyn",
+      "complex_id": "356",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Church Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "245",
+      "name": "Beverly Rd",
+      "display": "Beverly Rd",
+      "borough": "Brooklyn",
+      "complex_id": "357",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Beverly Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "246",
+      "name": "Newkirk Av-Little Haiti",
+      "display": "Newkirk Ave-Little Haiti",
+      "borough": "Brooklyn",
+      "complex_id": "358",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Newkirk Ave-Little Haiti"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "247",
+      "name": "Flatbush Av-Brooklyn College",
+      "display": "Flatbush Ave-Brooklyn College",
+      "borough": "Brooklyn",
+      "complex_id": "359",
+      "lines": [
+        "2",
+        "5"
+      ],
+      "aliases": [
+        "Flatbush Ave-Brooklyn College"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "248",
+      "name": "Nostrand Av",
+      "display": "Nostrand Ave",
+      "borough": "Brooklyn",
+      "complex_id": "343",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Nostrand Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "249",
+      "name": "Kingston Av",
+      "display": "Kingston Ave",
+      "borough": "Brooklyn",
+      "complex_id": "344",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Kingston Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "250",
+      "name": "Crown Hts-Utica Av",
+      "display": "Crown Hts-Utica Ave",
+      "borough": "Brooklyn",
+      "complex_id": "345",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Crown Hts-Utica Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "251",
+      "name": "Sutter Av-Rutland Rd",
+      "display": "Sutter Ave-Rutland Rd",
+      "borough": "Brooklyn",
+      "complex_id": "346",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Sutter Ave-Rutland Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "252",
+      "name": "Saratoga Av",
+      "display": "Saratoga Ave",
+      "borough": "Brooklyn",
+      "complex_id": "347",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Saratoga Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "253",
+      "name": "Rockaway Av",
+      "display": "Rockaway Ave",
+      "borough": "Brooklyn",
+      "complex_id": "348",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Rockaway Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "254",
+      "name": "Junius St",
+      "display": "Junius St",
+      "borough": "Brooklyn",
+      "complex_id": "349",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Junius St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "255",
+      "name": "Pennsylvania Av",
+      "display": "Pennsylvania Ave",
+      "borough": "Brooklyn",
+      "complex_id": "350",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Pennsylvania Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "256",
+      "name": "Van Siclen Av",
+      "display": "Van Siclen Ave",
+      "borough": "Brooklyn",
+      "complex_id": "351",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Van Siclen Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "257",
+      "name": "New Lots Av",
+      "display": "New Lots Ave",
+      "borough": "Brooklyn",
+      "complex_id": "352",
+      "lines": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "New Lots Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "301",
+      "name": "Harlem-148 St",
+      "display": "Harlem-148 St",
+      "borough": "Manhattan",
+      "complex_id": "436",
+      "lines": [
+        "3"
+      ],
+      "aliases": [
+        "Harlem-148 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "302",
+      "name": "145 St",
+      "display": "145 St",
+      "borough": "Manhattan",
+      "complex_id": "437",
+      "lines": [
+        "3"
+      ],
+      "aliases": [
+        "145 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "401",
+      "name": "Woodlawn",
+      "display": "Woodlawn",
+      "borough": "The Bronx",
+      "complex_id": "378",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "Woodlawn"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "402",
+      "name": "Mosholu Pkwy",
+      "display": "Mosholu Pkwy",
+      "borough": "The Bronx",
+      "complex_id": "379",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "Mosholu Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "405",
+      "name": "Bedford Park Blvd-Lehman College",
+      "display": "Bedford Park Blvd-Lehman College",
+      "borough": "The Bronx",
+      "complex_id": "380",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "Bedford Park Blvd-Lehman College"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "406",
+      "name": "Kingsbridge Rd",
+      "display": "Kingsbridge Rd",
+      "borough": "The Bronx",
+      "complex_id": "381",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "Kingsbridge Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "407",
+      "name": "Fordham Rd",
+      "display": "Fordham Rd",
+      "borough": "The Bronx",
+      "complex_id": "382",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "Fordham Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "408",
+      "name": "183 St",
+      "display": "183 St",
+      "borough": "The Bronx",
+      "complex_id": "383",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "183 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "409",
+      "name": "Burnside Av",
+      "display": "Burnside Ave",
+      "borough": "The Bronx",
+      "complex_id": "384",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "Burnside Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "410",
+      "name": "176 St",
+      "display": "176 St",
+      "borough": "The Bronx",
+      "complex_id": "385",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "176 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "411",
+      "name": "Mt Eden Av",
+      "display": "Mt Eden Ave",
+      "borough": "The Bronx",
+      "complex_id": "386",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "Mt Eden Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "412",
+      "name": "170 St",
+      "display": "170 St",
+      "borough": "The Bronx",
+      "complex_id": "387",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "170 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "413",
+      "name": "167 St",
+      "display": "167 St",
+      "borough": "The Bronx",
+      "complex_id": "388",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "167 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "414",
+      "name": "161 St-Yankee Stadium",
+      "display": "161 St-Yankee Stadium",
+      "borough": "The Bronx",
+      "complex_id": "604",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "161 St-Yankee Stadium"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "415",
+      "name": "149 St-Hostos",
+      "display": "149 St-Hostos",
+      "borough": "The Bronx",
+      "complex_id": "603",
+      "lines": [
+        "4"
+      ],
+      "aliases": [
+        "149 St-Grand Concourse"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "416",
+      "name": "138 St-Grand Concourse",
+      "display": "138 St-Grand Concourse",
+      "borough": "The Bronx",
+      "complex_id": "391",
+      "lines": [
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "138 St-Grand Concourse"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "418",
+      "name": "Fulton St",
+      "display": "Fulton St",
+      "borough": "Manhattan",
+      "complex_id": "628",
+      "lines": [
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Fulton St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "419",
+      "name": "Wall St",
+      "display": "Wall St",
+      "borough": "Manhattan",
+      "complex_id": "413",
+      "lines": [
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Wall St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "420",
+      "name": "Bowling Green",
+      "display": "Bowling Green",
+      "borough": "Manhattan",
+      "complex_id": "414",
+      "lines": [
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Bowling Green"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "423",
+      "name": "Borough Hall",
+      "display": "Borough Hall",
+      "borough": "Brooklyn",
+      "complex_id": "620",
+      "lines": [
+        "4",
+        "5"
+      ],
+      "aliases": [
+        "Borough Hall"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "501",
+      "name": "Eastchester-Dyre Av",
+      "display": "Eastchester-Dyre Ave",
+      "borough": "The Bronx",
+      "complex_id": "442",
+      "lines": [
+        "5"
+      ],
+      "aliases": [
+        "Eastchester-Dyre Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "502",
+      "name": "Baychester Av",
+      "display": "Baychester Ave",
+      "borough": "The Bronx",
+      "complex_id": "443",
+      "lines": [
+        "5"
+      ],
+      "aliases": [
+        "Baychester Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "503",
+      "name": "Gun Hill Rd",
+      "display": "Gun Hill Rd (The Bronx, Dyre Av)",
+      "borough": "The Bronx",
+      "complex_id": "444",
+      "lines": [
+        "5"
+      ],
+      "aliases": [],
+      "historical_lines": []
+    },
+    {
+      "id": "504",
+      "name": "Pelham Pkwy",
+      "display": "Pelham Pkwy (The Bronx, Dyre Av)",
+      "borough": "The Bronx",
+      "complex_id": "445",
+      "lines": [
+        "5"
+      ],
+      "aliases": [],
+      "historical_lines": []
+    },
+    {
+      "id": "505",
+      "name": "Morris Park",
+      "display": "Morris Park",
+      "borough": "The Bronx",
+      "complex_id": "446",
+      "lines": [
+        "5"
+      ],
+      "aliases": [
+        "Morris Park"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "601",
+      "name": "Pelham Bay Park",
+      "display": "Pelham Bay Park",
+      "borough": "The Bronx",
+      "complex_id": "360",
+      "lines": [
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Pelham Bay Park"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "602",
+      "name": "Buhre Av",
+      "display": "Buhre Ave",
+      "borough": "The Bronx",
+      "complex_id": "361",
+      "lines": [
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Buhre Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "603",
+      "name": "Middletown Rd",
+      "display": "Middletown Rd",
+      "borough": "The Bronx",
+      "complex_id": "362",
+      "lines": [
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Middletown Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "604",
+      "name": "Westchester Sq-E Tremont Av",
+      "display": "Westchester Sq-E Tremont Ave",
+      "borough": "The Bronx",
+      "complex_id": "363",
+      "lines": [
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Westchester Sq-E Tremont Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "606",
+      "name": "Zerega Av",
+      "display": "Zerega Ave",
+      "borough": "The Bronx",
+      "complex_id": "364",
+      "lines": [
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Zerega Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "607",
+      "name": "Castle Hill Av",
+      "display": "Castle Hill Ave",
+      "borough": "The Bronx",
+      "complex_id": "365",
+      "lines": [
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Castle Hill Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "608",
+      "name": "Parkchester",
+      "display": "Parkchester",
+      "borough": "The Bronx",
+      "complex_id": "366",
+      "lines": [
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Parkchester"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "609",
+      "name": "St Lawrence Av",
+      "display": "St Lawrence Ave",
+      "borough": "The Bronx",
+      "complex_id": "367",
+      "lines": [
+        "6"
+      ],
+      "aliases": [
+        "St Lawrence Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "610",
+      "name": "Morrison Av-Soundview",
+      "display": "Morrison Ave-Soundview",
+      "borough": "The Bronx",
+      "complex_id": "368",
+      "lines": [
+        "6"
+      ],
+      "aliases": [
+        "Morrison Ave-Soundview"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "611",
+      "name": "Elder Av",
+      "display": "Elder Ave",
+      "borough": "The Bronx",
+      "complex_id": "369",
+      "lines": [
+        "6"
+      ],
+      "aliases": [
+        "Elder Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "612",
+      "name": "Whitlock Av",
+      "display": "Whitlock Ave",
+      "borough": "The Bronx",
+      "complex_id": "370",
+      "lines": [
+        "6"
+      ],
+      "aliases": [
+        "Whitlock Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "613",
+      "name": "Hunts Point Av",
+      "display": "Hunts Point Ave",
+      "borough": "The Bronx",
+      "complex_id": "371",
+      "lines": [
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Hunts Point Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "614",
+      "name": "Longwood Av",
+      "display": "Longwood Ave",
+      "borough": "The Bronx",
+      "complex_id": "372",
+      "lines": [
+        "6"
+      ],
+      "aliases": [
+        "Longwood Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "615",
+      "name": "E 149 St",
+      "display": "E 149 St",
+      "borough": "The Bronx",
+      "complex_id": "373",
+      "lines": [
+        "6"
+      ],
+      "aliases": [
+        "E 149 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "616",
+      "name": "E 143 St-St Mary's St",
+      "display": "E 143 St-St Mary's St",
+      "borough": "The Bronx",
+      "complex_id": "374",
+      "lines": [
+        "6"
+      ],
+      "aliases": [
+        "E 143 St-St Mary's St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "617",
+      "name": "Cypress Av",
+      "display": "Cypress Ave",
+      "borough": "The Bronx",
+      "complex_id": "375",
+      "lines": [
+        "6"
+      ],
+      "aliases": [
+        "Cypress Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "618",
+      "name": "Brook Av",
+      "display": "Brook Ave",
+      "borough": "The Bronx",
+      "complex_id": "376",
+      "lines": [
+        "6"
+      ],
+      "aliases": [
+        "Brook Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "619",
+      "name": "3 Av-138 St",
+      "display": "3 Ave-138 St",
+      "borough": "The Bronx",
+      "complex_id": "377",
+      "lines": [
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "3 Ave-138 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "621",
+      "name": "125 St",
+      "display": "125 St",
+      "borough": "Manhattan",
+      "complex_id": "392",
+      "lines": [
+        "4",
+        "5",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "125 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "622",
+      "name": "116 St",
+      "display": "116 St",
+      "borough": "Manhattan",
+      "complex_id": "393",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "116 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "623",
+      "name": "110 St",
+      "display": "110 St",
+      "borough": "Manhattan",
+      "complex_id": "394",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "110 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "624",
+      "name": "103 St",
+      "display": "103 St",
+      "borough": "Manhattan",
+      "complex_id": "395",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "103 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "625",
+      "name": "96 St",
+      "display": "96 St",
+      "borough": "Manhattan",
+      "complex_id": "396",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "96 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "626",
+      "name": "86 St",
+      "display": "86 St",
+      "borough": "Manhattan",
+      "complex_id": "397",
+      "lines": [
+        "4",
+        "5",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "86 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "627",
+      "name": "77 St",
+      "display": "77 St",
+      "borough": "Manhattan",
+      "complex_id": "398",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "77 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "628",
+      "name": "68 St-Hunter College",
+      "display": "68 St-Hunter College",
+      "borough": "Manhattan",
+      "complex_id": "399",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "68 St-Hunter College"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "629",
+      "name": "59 St",
+      "display": "59 St",
+      "borough": "Manhattan",
+      "complex_id": "613",
+      "lines": [
+        "4",
+        "5",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "59 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "630",
+      "name": "51 St",
+      "display": "51 St",
+      "borough": "Manhattan",
+      "complex_id": "612",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "51 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "631",
+      "name": "Grand Central-42 St",
+      "display": "Grand Central-42 St",
+      "borough": "Manhattan",
+      "complex_id": "610",
+      "lines": [
+        "4",
+        "5",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Grand Central-42 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "632",
+      "name": "33 St",
+      "display": "33 St",
+      "borough": "Manhattan",
+      "complex_id": "403",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "33 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "633",
+      "name": "28 St",
+      "display": "28 St",
+      "borough": "Manhattan",
+      "complex_id": "404",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "28 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "634",
+      "name": "23 St-Baruch College",
+      "display": "23 St-Baruch College",
+      "borough": "Manhattan",
+      "complex_id": "405",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "23 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "635",
+      "name": "14 St-Union Sq",
+      "display": "14 St-Union Sq",
+      "borough": "Manhattan",
+      "complex_id": "602",
+      "lines": [
+        "4",
+        "5",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "14 St-Union Sq"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "636",
+      "name": "Astor Pl",
+      "display": "Astor Pl",
+      "borough": "Manhattan",
+      "complex_id": "407",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Astor Pl"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "637",
+      "name": "Bleecker St",
+      "display": "Bleecker St",
+      "borough": "Manhattan",
+      "complex_id": "619",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Bleecker St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "638",
+      "name": "Spring St",
+      "display": "Spring St",
+      "borough": "Manhattan",
+      "complex_id": "409",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Spring St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "639",
+      "name": "Canal St",
+      "display": "Canal St",
+      "borough": "Manhattan",
+      "complex_id": "623",
+      "lines": [
+        "4",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Canal St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "640",
+      "name": "Brooklyn Bridge-City Hall",
+      "display": "Brooklyn Bridge-City Hall",
+      "borough": "Manhattan",
+      "complex_id": "622",
+      "lines": [
+        "4",
+        "5",
+        "6",
+        "6X"
+      ],
+      "aliases": [
+        "Brooklyn Bridge-City Hall"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "701",
+      "name": "Flushing-Main St",
+      "display": "Flushing-Main St",
+      "borough": "Queens",
+      "complex_id": "447",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "Flushing-Main St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "702",
+      "name": "Mets-Willets Point",
+      "display": "Mets-Willets Point",
+      "borough": "Queens",
+      "complex_id": "448",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "Mets-Willets Point"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "705",
+      "name": "111 St",
+      "display": "111 St",
+      "borough": "Queens",
+      "complex_id": "449",
+      "lines": [
+        "7"
+      ],
+      "aliases": [
+        "111 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "706",
+      "name": "103 St-Corona Plaza",
+      "display": "103 St-Corona Plaza",
+      "borough": "Queens",
+      "complex_id": "450",
+      "lines": [
+        "7"
+      ],
+      "aliases": [
+        "103 St-Corona Plaza"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "707",
+      "name": "Junction Blvd",
+      "display": "Junction Blvd",
+      "borough": "Queens",
+      "complex_id": "451",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "Junction Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "708",
+      "name": "90 St-Elmhurst Av",
+      "display": "90 St-Elmhurst Ave",
+      "borough": "Queens",
+      "complex_id": "452",
+      "lines": [
+        "7"
+      ],
+      "aliases": [
+        "90 St-Elmhurst Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "709",
+      "name": "82 St-Jackson Hts",
+      "display": "82 St-Jackson Hts",
+      "borough": "Queens",
+      "complex_id": "453",
+      "lines": [
+        "7"
+      ],
+      "aliases": [
+        "82 St-Jackson Hts"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "710",
+      "name": "74 St-Broadway",
+      "display": "74 St-Broadway",
+      "borough": "Queens",
+      "complex_id": "616",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "74 St-Broadway"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "711",
+      "name": "69 St",
+      "display": "69 St",
+      "borough": "Queens",
+      "complex_id": "455",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "69 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "712",
+      "name": "61 St-Woodside",
+      "display": "61 St-Woodside",
+      "borough": "Queens",
+      "complex_id": "456",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "61 St-Woodside"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "713",
+      "name": "52 St",
+      "display": "52 St",
+      "borough": "Queens",
+      "complex_id": "457",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "52 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "714",
+      "name": "46 St-Bliss St",
+      "display": "46 St-Bliss St",
+      "borough": "Queens",
+      "complex_id": "458",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "46 St-Bliss St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "715",
+      "name": "40 St-Lowery St",
+      "display": "40 St-Lowery St",
+      "borough": "Queens",
+      "complex_id": "459",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "40 St-Lowery St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "716",
+      "name": "33 St-Rawson St",
+      "display": "33 St-Rawson St",
+      "borough": "Queens",
+      "complex_id": "460",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "33 St-Rawson St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "718",
+      "name": "Queensboro Plaza",
+      "display": "Queensboro Plaza",
+      "borough": "Queens",
+      "complex_id": "461",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "Queensboro Plaza"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "719",
+      "name": "Court Sq",
+      "display": "Court Sq",
+      "borough": "Queens",
+      "complex_id": "606",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "Court Sq"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "720",
+      "name": "Hunters Point Av",
+      "display": "Hunters Point Ave",
+      "borough": "Queens",
+      "complex_id": "463",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "Hunters Point Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "721",
+      "name": "Vernon Blvd-Jackson Av",
+      "display": "Vernon Blvd-Jackson Ave",
+      "borough": "Queens",
+      "complex_id": "464",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "Vernon Blvd-Jackson Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "723",
+      "name": "Grand Central-42 St",
+      "display": "Grand Central-42 St",
+      "borough": "Manhattan",
+      "complex_id": "610",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "Grand Central-42 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "724",
+      "name": "5 Av",
+      "display": "5 Ave",
+      "borough": "Manhattan",
+      "complex_id": "609",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "5 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "725",
+      "name": "Times Sq-42 St",
+      "display": "Times Sq-42 St",
+      "borough": "Manhattan",
+      "complex_id": "611",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "Times Sq-42 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "726",
+      "name": "34 St-Hudson Yards",
+      "display": "34 St-Hudson Yards",
+      "borough": "Manhattan",
+      "complex_id": "471",
+      "lines": [
+        "7",
+        "7X"
+      ],
+      "aliases": [
+        "34 St-Hudson Yards"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "901",
+      "name": "Grand Central-42 St",
+      "display": "Grand Central-42 St",
+      "borough": "Manhattan",
+      "complex_id": "610",
+      "lines": [
+        "S"
+      ],
+      "aliases": [
+        "Grand Central-42 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "902",
+      "name": "Times Sq-42 St",
+      "display": "Times Sq-42 St",
+      "borough": "Manhattan",
+      "complex_id": "611",
+      "lines": [
+        "S"
+      ],
+      "aliases": [
+        "Times Sq-42 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A02",
+      "name": "Inwood-207 St",
+      "display": "Inwood-207 St",
+      "borough": "Manhattan",
+      "complex_id": "143",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Inwood-207 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A03",
+      "name": "Dyckman St",
+      "display": "Dyckman St",
+      "borough": "Manhattan",
+      "complex_id": "144",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Dyckman St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A05",
+      "name": "190 St",
+      "display": "190 St",
+      "borough": "Manhattan",
+      "complex_id": "145",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "190 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A06",
+      "name": "181 St",
+      "display": "181 St",
+      "borough": "Manhattan",
+      "complex_id": "146",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "181 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A07",
+      "name": "175 St",
+      "display": "175 St",
+      "borough": "Manhattan",
+      "complex_id": "147",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "175 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A09",
+      "name": "168 St",
+      "display": "168 St",
+      "borough": "Manhattan",
+      "complex_id": "605",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "168 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A10",
+      "name": "163 St-Amsterdam Av",
+      "display": "163 St-Amsterdam Ave",
+      "borough": "Manhattan",
+      "complex_id": "149",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "163 St-Amsterdam Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A11",
+      "name": "155 St",
+      "display": "155 St",
+      "borough": "Manhattan",
+      "complex_id": "150",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "155 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A12",
+      "name": "145 St",
+      "display": "145 St",
+      "borough": "Manhattan",
+      "complex_id": "151",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "145 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A14",
+      "name": "135 St",
+      "display": "135 St",
+      "borough": "Manhattan",
+      "complex_id": "152",
+      "lines": [
+        "A",
+        "B",
+        "C"
+      ],
+      "aliases": [
+        "135 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A15",
+      "name": "125 St",
+      "display": "125 St",
+      "borough": "Manhattan",
+      "complex_id": "153",
+      "lines": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "aliases": [
+        "125 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A16",
+      "name": "116 St",
+      "display": "116 St",
+      "borough": "Manhattan",
+      "complex_id": "154",
+      "lines": [
+        "A",
+        "B",
+        "C"
+      ],
+      "aliases": [
+        "116 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A17",
+      "name": "Cathedral Pkwy (110 St)",
+      "display": "Cathedral Pkwy (110 St)",
+      "borough": "Manhattan",
+      "complex_id": "155",
+      "lines": [
+        "A",
+        "B",
+        "C"
+      ],
+      "aliases": [
+        "Cathedral Pkwy (110 St)"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A18",
+      "name": "103 St",
+      "display": "103 St",
+      "borough": "Manhattan",
+      "complex_id": "156",
+      "lines": [
+        "A",
+        "B",
+        "C"
+      ],
+      "aliases": [
+        "103 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A19",
+      "name": "96 St",
+      "display": "96 St",
+      "borough": "Manhattan",
+      "complex_id": "157",
+      "lines": [
+        "A",
+        "B",
+        "C"
+      ],
+      "aliases": [
+        "96 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A20",
+      "name": "86 St",
+      "display": "86 St",
+      "borough": "Manhattan",
+      "complex_id": "158",
+      "lines": [
+        "A",
+        "B",
+        "C"
+      ],
+      "aliases": [
+        "86 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A21",
+      "name": "81 St-Museum of Natural History",
+      "display": "81 St-Museum of Natural History",
+      "borough": "Manhattan",
+      "complex_id": "159",
+      "lines": [
+        "A",
+        "B",
+        "C"
+      ],
+      "aliases": [
+        "81 St-Museum of Natural History"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A22",
+      "name": "72 St",
+      "display": "72 St",
+      "borough": "Manhattan",
+      "complex_id": "160",
+      "lines": [
+        "A",
+        "B",
+        "C"
+      ],
+      "aliases": [
+        "72 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A24",
+      "name": "59 St-Columbus Circle",
+      "display": "59 St-Columbus Circle",
+      "borough": "Manhattan",
+      "complex_id": "614",
+      "lines": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "aliases": [
+        "59 St-Columbus Circle"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A25",
+      "name": "50 St",
+      "display": "50 St",
+      "borough": "Manhattan",
+      "complex_id": "162",
+      "lines": [
+        "A",
+        "C",
+        "E"
+      ],
+      "aliases": [
+        "50 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A27",
+      "name": "42 St-Port Authority Bus Terminal",
+      "display": "42 St-Port Authority Bus Terminal",
+      "borough": "Manhattan",
+      "complex_id": "611",
+      "lines": [
+        "A",
+        "C",
+        "E"
+      ],
+      "aliases": [
+        "42 St-Port Authority Bus Terminal"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A28",
+      "name": "34 St-Penn Station",
+      "display": "34 St-Penn Station",
+      "borough": "Manhattan",
+      "complex_id": "164",
+      "lines": [
+        "A",
+        "C",
+        "E"
+      ],
+      "aliases": [
+        "34 St-Penn Station"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A30",
+      "name": "23 St",
+      "display": "23 St",
+      "borough": "Manhattan",
+      "complex_id": "165",
+      "lines": [
+        "A",
+        "C",
+        "E"
+      ],
+      "aliases": [
+        "23 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A31",
+      "name": "14 St",
+      "display": "14 St",
+      "borough": "Manhattan",
+      "complex_id": "618",
+      "lines": [
+        "A",
+        "C",
+        "E"
+      ],
+      "aliases": [
+        "14 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A32",
+      "name": "W 4 St-Wash Sq",
+      "display": "W 4 St-Wash Sq",
+      "borough": "Manhattan",
+      "complex_id": "167",
+      "lines": [
+        "A",
+        "C",
+        "E"
+      ],
+      "aliases": [
+        "W 4 St-Wash Sq"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A33",
+      "name": "Spring St",
+      "display": "Spring St",
+      "borough": "Manhattan",
+      "complex_id": "168",
+      "lines": [
+        "A",
+        "C",
+        "E"
+      ],
+      "aliases": [
+        "Spring St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A34",
+      "name": "Canal St",
+      "display": "Canal St",
+      "borough": "Manhattan",
+      "complex_id": "169",
+      "lines": [
+        "A",
+        "C",
+        "E"
+      ],
+      "aliases": [
+        "Canal St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A36",
+      "name": "Chambers St",
+      "display": "Chambers St",
+      "borough": "Manhattan",
+      "complex_id": "624",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Chambers St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A38",
+      "name": "Fulton St",
+      "display": "Fulton St",
+      "borough": "Manhattan",
+      "complex_id": "628",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Fulton St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A40",
+      "name": "High St",
+      "display": "High St",
+      "borough": "Brooklyn",
+      "complex_id": "173",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "High St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A41",
+      "name": "Jay St-MetroTech",
+      "display": "Jay St-MetroTech",
+      "borough": "Brooklyn",
+      "complex_id": "636",
+      "lines": [
+        "A",
+        "C",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Jay St-MetroTech"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A42",
+      "name": "Hoyt-Schermerhorn Sts",
+      "display": "Hoyt-Schermerhorn Sts",
+      "borough": "Brooklyn",
+      "complex_id": "175",
+      "lines": [
+        "A",
+        "C",
+        "G"
+      ],
+      "aliases": [
+        "Hoyt-Schermerhorn Sts"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A43",
+      "name": "Lafayette Av",
+      "display": "Lafayette Ave",
+      "borough": "Brooklyn",
+      "complex_id": "176",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Lafayette Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A44",
+      "name": "Clinton-Washington Avs",
+      "display": "Clinton-Washington Aves",
+      "borough": "Brooklyn",
+      "complex_id": "177",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Clinton-Washington Aves"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A45",
+      "name": "Franklin Av",
+      "display": "Franklin Ave",
+      "borough": "Brooklyn",
+      "complex_id": "627",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Franklin Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A46",
+      "name": "Nostrand Av",
+      "display": "Nostrand Ave",
+      "borough": "Brooklyn",
+      "complex_id": "179",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Nostrand Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A47",
+      "name": "Kingston-Throop Avs",
+      "display": "Kingston-Throop Aves",
+      "borough": "Brooklyn",
+      "complex_id": "180",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Kingston-Throop Aves"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A48",
+      "name": "Utica Av",
+      "display": "Utica Ave",
+      "borough": "Brooklyn",
+      "complex_id": "181",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Utica Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A49",
+      "name": "Ralph Av",
+      "display": "Ralph Ave",
+      "borough": "Brooklyn",
+      "complex_id": "182",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Ralph Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A50",
+      "name": "Rockaway Av",
+      "display": "Rockaway Ave",
+      "borough": "Brooklyn",
+      "complex_id": "183",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Rockaway Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A51",
+      "name": "Broadway Junction",
+      "display": "Broadway Junction",
+      "borough": "Brooklyn",
+      "complex_id": "621",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Broadway Junction"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A52",
+      "name": "Liberty Av",
+      "display": "Liberty Ave",
+      "borough": "Brooklyn",
+      "complex_id": "185",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Liberty Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A53",
+      "name": "Van Siclen Av",
+      "display": "Van Siclen Ave",
+      "borough": "Brooklyn",
+      "complex_id": "186",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Van Siclen Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A54",
+      "name": "Shepherd Av",
+      "display": "Shepherd Ave",
+      "borough": "Brooklyn",
+      "complex_id": "187",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Shepherd Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A55",
+      "name": "Euclid Av",
+      "display": "Euclid Ave",
+      "borough": "Brooklyn",
+      "complex_id": "188",
+      "lines": [
+        "A",
+        "C"
+      ],
+      "aliases": [
+        "Euclid Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A57",
+      "name": "Grant Av",
+      "display": "Grant Ave",
+      "borough": "Brooklyn",
+      "complex_id": "189",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Grant Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A59",
+      "name": "80 St",
+      "display": "80 St",
+      "borough": "Queens",
+      "complex_id": "190",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "80 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A60",
+      "name": "88 St",
+      "display": "88 St",
+      "borough": "Queens",
+      "complex_id": "191",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "88 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A61",
+      "name": "Rockaway Blvd",
+      "display": "Rockaway Blvd",
+      "borough": "Queens",
+      "complex_id": "192",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Rockaway Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A63",
+      "name": "104 St",
+      "display": "104 St",
+      "borough": "Queens",
+      "complex_id": "193",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "104 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A64",
+      "name": "111 St",
+      "display": "111 St",
+      "borough": "Queens",
+      "complex_id": "194",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "111 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "A65",
+      "name": "Ozone Park-Lefferts Blvd",
+      "display": "Ozone Park-Lefferts Blvd",
+      "borough": "Queens",
+      "complex_id": "195",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Ozone Park-Lefferts Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B04",
+      "name": "21 St-Queensbridge",
+      "display": "21 St-Queensbridge",
+      "borough": "Queens",
+      "complex_id": "221",
+      "lines": [
+        "F",
+        "M"
+      ],
+      "aliases": [
+        "21 St-Queensbridge"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B06",
+      "name": "Roosevelt Island",
+      "display": "Roosevelt Island",
+      "borough": "Manhattan",
+      "complex_id": "222",
+      "lines": [
+        "F",
+        "M"
+      ],
+      "aliases": [
+        "Roosevelt Island"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B08",
+      "name": "Lexington Av/63 St",
+      "display": "Lexington Ave/63 St",
+      "borough": "Manhattan",
+      "complex_id": "223",
+      "lines": [
+        "F",
+        "M",
+        "N",
+        "Q",
+        "R"
+      ],
+      "aliases": [
+        "Lexington Ave/63 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B10",
+      "name": "57 St",
+      "display": "57 St",
+      "borough": "Manhattan",
+      "complex_id": "224",
+      "lines": [
+        "F",
+        "M"
+      ],
+      "aliases": [
+        "57 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B12",
+      "name": "9 Av",
+      "display": "9 Ave",
+      "borough": "Brooklyn",
+      "complex_id": "59",
+      "lines": [
+        "D",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "9 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B13",
+      "name": "Fort Hamilton Pkwy",
+      "display": "Fort Hamilton Pkwy",
+      "borough": "Brooklyn",
+      "complex_id": "60",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "Fort Hamilton Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B14",
+      "name": "50 St",
+      "display": "50 St",
+      "borough": "Brooklyn",
+      "complex_id": "61",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "50 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B15",
+      "name": "55 St",
+      "display": "55 St",
+      "borough": "Brooklyn",
+      "complex_id": "62",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "55 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B16",
+      "name": "62 St",
+      "display": "62 St",
+      "borough": "Brooklyn",
+      "complex_id": "615",
+      "lines": [
+        "D",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "62 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B17",
+      "name": "71 St",
+      "display": "71 St",
+      "borough": "Brooklyn",
+      "complex_id": "64",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "71 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B18",
+      "name": "79 St",
+      "display": "79 St",
+      "borough": "Brooklyn",
+      "complex_id": "65",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "79 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B19",
+      "name": "18 Av",
+      "display": "18 Ave",
+      "borough": "Brooklyn",
+      "complex_id": "66",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "18 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B20",
+      "name": "20 Av",
+      "display": "20 Ave",
+      "borough": "Brooklyn",
+      "complex_id": "67",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "20 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B21",
+      "name": "Bay Pkwy",
+      "display": "Bay Pkwy (Brooklyn, West End)",
+      "borough": "Brooklyn",
+      "complex_id": "68",
+      "lines": [
+        "D",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Bay Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B22",
+      "name": "25 Av",
+      "display": "25 Ave",
+      "borough": "Brooklyn",
+      "complex_id": "69",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "25 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "B23",
+      "name": "Bay 50 St",
+      "display": "Bay 50 St",
+      "borough": "Brooklyn",
+      "complex_id": "70",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "Bay 50 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D01",
+      "name": "Norwood-205 St",
+      "display": "Norwood-205 St",
+      "borough": "The Bronx",
+      "complex_id": "210",
+      "lines": [
+        "D"
+      ],
+      "aliases": [
+        "Norwood-205 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D03",
+      "name": "Bedford Park Blvd",
+      "display": "Bedford Park Blvd",
+      "borough": "The Bronx",
+      "complex_id": "211",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "Bedford Park Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D04",
+      "name": "Kingsbridge Rd",
+      "display": "Kingsbridge Rd",
+      "borough": "The Bronx",
+      "complex_id": "212",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "Kingsbridge Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D05",
+      "name": "Fordham Rd",
+      "display": "Fordham Rd",
+      "borough": "The Bronx",
+      "complex_id": "213",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "Fordham Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D06",
+      "name": "182-183 Sts",
+      "display": "182-183 Sts",
+      "borough": "The Bronx",
+      "complex_id": "214",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "182-183 Sts"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D07",
+      "name": "Tremont Av",
+      "display": "Tremont Ave",
+      "borough": "The Bronx",
+      "complex_id": "215",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "Tremont Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D08",
+      "name": "174-175 Sts",
+      "display": "174-175 Sts",
+      "borough": "The Bronx",
+      "complex_id": "216",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "174-175 Sts"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D09",
+      "name": "170 St",
+      "display": "170 St",
+      "borough": "The Bronx",
+      "complex_id": "217",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "170 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D10",
+      "name": "167 St",
+      "display": "167 St",
+      "borough": "The Bronx",
+      "complex_id": "218",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "167 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D11",
+      "name": "161 St-Yankee Stadium",
+      "display": "161 St-Yankee Stadium",
+      "borough": "The Bronx",
+      "complex_id": "604",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "161 St-Yankee Stadium"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D12",
+      "name": "155 St",
+      "display": "155 St",
+      "borough": "Manhattan",
+      "complex_id": "220",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "155 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D13",
+      "name": "145 St",
+      "display": "145 St",
+      "borough": "Manhattan",
+      "complex_id": "151",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "145 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D14",
+      "name": "7 Av",
+      "display": "7 Ave (Manhattan, Queens Blvd)",
+      "borough": "Manhattan",
+      "complex_id": "277",
+      "lines": [
+        "B",
+        "D",
+        "E"
+      ],
+      "aliases": [
+        "7 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D15",
+      "name": "47-50 Sts-Rockefeller Ctr",
+      "display": "47-50 Sts-Rockefeller Ctr",
+      "borough": "Manhattan",
+      "complex_id": "225",
+      "lines": [
+        "B",
+        "D",
+        "F",
+        "FX",
+        "M"
+      ],
+      "aliases": [
+        "47-50 Sts-Rockefeller Ctr"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D16",
+      "name": "42 St-Bryant Pk",
+      "display": "42 St-Bryant Pk",
+      "borough": "Manhattan",
+      "complex_id": "609",
+      "lines": [
+        "B",
+        "D",
+        "F",
+        "FX",
+        "M"
+      ],
+      "aliases": [
+        "42 St-Bryant Pk"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D17",
+      "name": "34 St-Herald Sq",
+      "display": "34 St-Herald Sq",
+      "borough": "Manhattan",
+      "complex_id": "607",
+      "lines": [
+        "B",
+        "D",
+        "F",
+        "FX",
+        "M"
+      ],
+      "aliases": [
+        "34 St-Herald Sq"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D18",
+      "name": "23 St",
+      "display": "23 St",
+      "borough": "Manhattan",
+      "complex_id": "228",
+      "lines": [
+        "F",
+        "FX",
+        "M"
+      ],
+      "aliases": [
+        "23 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D19",
+      "name": "14 St",
+      "display": "14 St",
+      "borough": "Manhattan",
+      "complex_id": "601",
+      "lines": [
+        "F",
+        "FX",
+        "M"
+      ],
+      "aliases": [
+        "14 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D20",
+      "name": "W 4 St-Wash Sq",
+      "display": "W 4 St-Wash Sq",
+      "borough": "Manhattan",
+      "complex_id": "167",
+      "lines": [
+        "B",
+        "D",
+        "F",
+        "FX",
+        "M"
+      ],
+      "aliases": [
+        "W 4 St-Wash Sq"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D21",
+      "name": "Broadway-Lafayette St",
+      "display": "Broadway-Lafayette St",
+      "borough": "Manhattan",
+      "complex_id": "619",
+      "lines": [
+        "B",
+        "D",
+        "F",
+        "FX",
+        "M"
+      ],
+      "aliases": [
+        "Broadway-Lafayette St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D22",
+      "name": "Grand St",
+      "display": "Grand St",
+      "borough": "Manhattan",
+      "complex_id": "231",
+      "lines": [
+        "B",
+        "D"
+      ],
+      "aliases": [
+        "Grand St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D24",
+      "name": "Atlantic Av-Barclays Ctr",
+      "display": "Atlantic Ave-Barclays Ctr",
+      "borough": "Brooklyn",
+      "complex_id": "617",
+      "lines": [
+        "B",
+        "Q"
+      ],
+      "aliases": [
+        "Atlantic Ave-Barclays Ctr"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D25",
+      "name": "7 Av",
+      "display": "7 Ave (Brooklyn, Broadway - Brighton)",
+      "borough": "Brooklyn",
+      "complex_id": "41",
+      "lines": [
+        "B",
+        "Q"
+      ],
+      "aliases": [
+        "7 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D26",
+      "name": "Prospect Park",
+      "display": "Prospect Park",
+      "borough": "Brooklyn",
+      "complex_id": "42",
+      "lines": [
+        "B",
+        "Q",
+        "S"
+      ],
+      "aliases": [
+        "Prospect Park"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D27",
+      "name": "Parkside Av",
+      "display": "Parkside Ave",
+      "borough": "Brooklyn",
+      "complex_id": "43",
+      "lines": [
+        "Q"
+      ],
+      "aliases": [
+        "Parkside Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D28",
+      "name": "Church Av",
+      "display": "Church Ave",
+      "borough": "Brooklyn",
+      "complex_id": "44",
+      "lines": [
+        "B",
+        "Q"
+      ],
+      "aliases": [
+        "Church Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D29",
+      "name": "Beverley Rd",
+      "display": "Beverley Rd",
+      "borough": "Brooklyn",
+      "complex_id": "45",
+      "lines": [
+        "Q"
+      ],
+      "aliases": [
+        "Beverley Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D30",
+      "name": "Cortelyou Rd",
+      "display": "Cortelyou Rd",
+      "borough": "Brooklyn",
+      "complex_id": "46",
+      "lines": [
+        "Q"
+      ],
+      "aliases": [
+        "Cortelyou Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D31",
+      "name": "Newkirk Plaza",
+      "display": "Newkirk Plaza",
+      "borough": "Brooklyn",
+      "complex_id": "47",
+      "lines": [
+        "B",
+        "Q"
+      ],
+      "aliases": [
+        "Newkirk Plaza"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D32",
+      "name": "Avenue H",
+      "display": "Avenue H",
+      "borough": "Brooklyn",
+      "complex_id": "48",
+      "lines": [
+        "Q"
+      ],
+      "aliases": [
+        "Aveenue H"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D33",
+      "name": "Avenue J",
+      "display": "Avenue J",
+      "borough": "Brooklyn",
+      "complex_id": "49",
+      "lines": [
+        "Q"
+      ],
+      "aliases": [
+        "Aveenue J"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D34",
+      "name": "Avenue M",
+      "display": "Avenue M",
+      "borough": "Brooklyn",
+      "complex_id": "50",
+      "lines": [
+        "Q"
+      ],
+      "aliases": [
+        "Aveenue M"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D35",
+      "name": "Kings Hwy",
+      "display": "Kings Hwy",
+      "borough": "Brooklyn",
+      "complex_id": "51",
+      "lines": [
+        "B",
+        "Q"
+      ],
+      "aliases": [
+        "Kings Hwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D37",
+      "name": "Avenue U",
+      "display": "Avenue U",
+      "borough": "Brooklyn",
+      "complex_id": "52",
+      "lines": [
+        "Q"
+      ],
+      "aliases": [
+        "Aveenue U"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D38",
+      "name": "Neck Rd",
+      "display": "Neck Rd",
+      "borough": "Brooklyn",
+      "complex_id": "53",
+      "lines": [
+        "Q"
+      ],
+      "aliases": [
+        "Neck Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D39",
+      "name": "Sheepshead Bay",
+      "display": "Sheepshead Bay",
+      "borough": "Brooklyn",
+      "complex_id": "54",
+      "lines": [
+        "B",
+        "Q"
+      ],
+      "aliases": [
+        "Sheepshead Bay"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D40",
+      "name": "Brighton Beach",
+      "display": "Brighton Beach",
+      "borough": "Brooklyn",
+      "complex_id": "55",
+      "lines": [
+        "B",
+        "Q"
+      ],
+      "aliases": [
+        "Brighton Beach"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D41",
+      "name": "Ocean Pkwy",
+      "display": "Ocean Pkwy",
+      "borough": "Brooklyn",
+      "complex_id": "56",
+      "lines": [
+        "Q"
+      ],
+      "aliases": [
+        "Ocean Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D42",
+      "name": "W 8 St-NY Aquarium",
+      "display": "W 8 St-NY Aquarium",
+      "borough": "Brooklyn",
+      "complex_id": "57",
+      "lines": [
+        "F",
+        "FX",
+        "Q"
+      ],
+      "aliases": [
+        "W 8 St-NY Aquarium"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "D43",
+      "name": "Coney Island-Stillwell Av",
+      "display": "Coney Island-Stillwell Ave",
+      "borough": "Brooklyn",
+      "complex_id": "58",
+      "lines": [
+        "D",
+        "F",
+        "FX",
+        "N",
+        "Q"
+      ],
+      "aliases": [
+        "Coney Island-Stillwell Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "E01",
+      "name": "World Trade Center",
+      "display": "World Trade Center",
+      "borough": "Manhattan",
+      "complex_id": "624",
+      "lines": [
+        "E"
+      ],
+      "aliases": [
+        "World Trade Center"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F01",
+      "name": "Jamaica-179 St",
+      "display": "Jamaica-179 St",
+      "borough": "Queens",
+      "complex_id": "254",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Jamaica-179 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F02",
+      "name": "169 St",
+      "display": "169 St",
+      "borough": "Queens",
+      "complex_id": "255",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "169 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F03",
+      "name": "Parsons Blvd",
+      "display": "Parsons Blvd",
+      "borough": "Queens",
+      "complex_id": "256",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Parsons Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F04",
+      "name": "Sutphin Blvd",
+      "display": "Sutphin Blvd",
+      "borough": "Queens",
+      "complex_id": "257",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Sutphin Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F05",
+      "name": "Briarwood",
+      "display": "Briarwood",
+      "borough": "Queens",
+      "complex_id": "258",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Briarwood"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F06",
+      "name": "Kew Gardens-Union Tpke",
+      "display": "Kew Gardens-Union Tpke",
+      "borough": "Queens",
+      "complex_id": "259",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Kew Gardens-Union Tpke"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F07",
+      "name": "75 Av",
+      "display": "75 Ave",
+      "borough": "Queens",
+      "complex_id": "260",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "75 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F09",
+      "name": "Court Sq-23 St",
+      "display": "Court Sq-23 St",
+      "borough": "Queens",
+      "complex_id": "606",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Court Sq-23 St"
+      ],
+      "historical_lines": [
+        "M"
+      ]
+    },
+    {
+      "id": "F11",
+      "name": "Lexington Av/53 St",
+      "display": "Lexington Ave/53 St",
+      "borough": "Manhattan",
+      "complex_id": "612",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Lexington Ave/53 St"
+      ],
+      "historical_lines": [
+        "M"
+      ]
+    },
+    {
+      "id": "F12",
+      "name": "5 Av/53 St",
+      "display": "5 Ave/53 St",
+      "borough": "Manhattan",
+      "complex_id": "276",
+      "lines": [
+        "E",
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "5 Ave/53 St"
+      ],
+      "historical_lines": [
+        "M"
+      ]
+    },
+    {
+      "id": "F14",
+      "name": "2 Av",
+      "display": "2 Ave",
+      "borough": "Manhattan",
+      "complex_id": "232",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "2 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F15",
+      "name": "Delancey St-Essex St",
+      "display": "Delancey St-Essex St",
+      "borough": "Manhattan",
+      "complex_id": "625",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Delancey St-Essex St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F16",
+      "name": "East Broadway",
+      "display": "East Broadway",
+      "borough": "Manhattan",
+      "complex_id": "234",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "East Broadway"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F18",
+      "name": "York St",
+      "display": "York St",
+      "borough": "Brooklyn",
+      "complex_id": "235",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "York St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F20",
+      "name": "Bergen St",
+      "display": "Bergen St",
+      "borough": "Brooklyn",
+      "complex_id": "236",
+      "lines": [
+        "F",
+        "G"
+      ],
+      "aliases": [
+        "Bergen St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F21",
+      "name": "Carroll St",
+      "display": "Carroll St",
+      "borough": "Brooklyn",
+      "complex_id": "237",
+      "lines": [
+        "F",
+        "G"
+      ],
+      "aliases": [
+        "Carroll St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F22",
+      "name": "Smith-9 Sts",
+      "display": "Smith-9 Sts",
+      "borough": "Brooklyn",
+      "complex_id": "238",
+      "lines": [
+        "F",
+        "G"
+      ],
+      "aliases": [
+        "Smith-9 Sts"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F23",
+      "name": "4 Av-9 St",
+      "display": "4 Ave-9 St",
+      "borough": "Brooklyn",
+      "complex_id": "608",
+      "lines": [
+        "F",
+        "G"
+      ],
+      "aliases": [
+        "4 Ave-9 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F24",
+      "name": "7 Av",
+      "display": "7 Ave",
+      "borough": "Brooklyn",
+      "complex_id": "240",
+      "lines": [
+        "F",
+        "FX",
+        "G"
+      ],
+      "aliases": [
+        "7 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F25",
+      "name": "15 St-Prospect Park",
+      "display": "15 St-Prospect Park",
+      "borough": "Brooklyn",
+      "complex_id": "241",
+      "lines": [
+        "F",
+        "G"
+      ],
+      "aliases": [
+        "15 St-Prospect Park"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F26",
+      "name": "Fort Hamilton Pkwy",
+      "display": "Fort Hamilton Pkwy",
+      "borough": "Brooklyn",
+      "complex_id": "242",
+      "lines": [
+        "F",
+        "G"
+      ],
+      "aliases": [
+        "Fort Hamilton Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F27",
+      "name": "Church Av",
+      "display": "Church Ave",
+      "borough": "Brooklyn",
+      "complex_id": "243",
+      "lines": [
+        "F",
+        "FX",
+        "G"
+      ],
+      "aliases": [
+        "Church Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F29",
+      "name": "Ditmas Av",
+      "display": "Ditmas Ave",
+      "borough": "Brooklyn",
+      "complex_id": "244",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Ditmas Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F30",
+      "name": "18 Av",
+      "display": "18 Ave",
+      "borough": "Brooklyn",
+      "complex_id": "245",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "18 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F31",
+      "name": "Avenue I",
+      "display": "Avenue I",
+      "borough": "Brooklyn",
+      "complex_id": "246",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Aveenue I"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F32",
+      "name": "Bay Pkwy",
+      "display": "Bay Pkwy",
+      "borough": "Brooklyn",
+      "complex_id": "247",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Bay Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F33",
+      "name": "Avenue N",
+      "display": "Avenue N",
+      "borough": "Brooklyn",
+      "complex_id": "248",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Aveenue N"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F34",
+      "name": "Avenue P",
+      "display": "Avenue P",
+      "borough": "Brooklyn",
+      "complex_id": "249",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Aveenue P"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F35",
+      "name": "Kings Hwy",
+      "display": "Kings Hwy",
+      "borough": "Brooklyn",
+      "complex_id": "250",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Kings Hwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F36",
+      "name": "Avenue U",
+      "display": "Avenue U",
+      "borough": "Brooklyn",
+      "complex_id": "251",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Aveenue U"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F38",
+      "name": "Avenue X",
+      "display": "Avenue X",
+      "borough": "Brooklyn",
+      "complex_id": "252",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Aveenue X"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "F39",
+      "name": "Neptune Av",
+      "display": "Neptune Ave",
+      "borough": "Brooklyn",
+      "complex_id": "253",
+      "lines": [
+        "F",
+        "FX"
+      ],
+      "aliases": [
+        "Neptune Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G05",
+      "name": "Jamaica Center-Parsons/Archer",
+      "display": "Jamaica Center-Parsons/Archer",
+      "borough": "Queens",
+      "complex_id": "278",
+      "lines": [
+        "E",
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Jamaica Center-Parsons/Archer"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G06",
+      "name": "Sutphin Blvd-Archer Av-JFK Airport",
+      "display": "Sutphin Blvd-Archer Ave-JFK Airport",
+      "borough": "Queens",
+      "complex_id": "279",
+      "lines": [
+        "E",
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Sutphin Blvd-Archer Ave-JFK Airport"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G07",
+      "name": "Jamaica-Van Wyck",
+      "display": "Jamaica-Van Wyck",
+      "borough": "Queens",
+      "complex_id": "280",
+      "lines": [
+        "E"
+      ],
+      "aliases": [
+        "Jamaica-Van Wyck"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G08",
+      "name": "Forest Hills-71 Av",
+      "display": "Forest Hills-71 Ave",
+      "borough": "Queens",
+      "complex_id": "261",
+      "lines": [
+        "E",
+        "F",
+        "FX",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "Forest Hills-71 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G09",
+      "name": "67 Av",
+      "display": "67 Ave",
+      "borough": "Queens",
+      "complex_id": "262",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "67 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G10",
+      "name": "63 Dr-Rego Park",
+      "display": "63 Dr-Rego Park",
+      "borough": "Queens",
+      "complex_id": "263",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "63 Dr-Rego Park"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G11",
+      "name": "Woodhaven Blvd",
+      "display": "Woodhaven Blvd",
+      "borough": "Queens",
+      "complex_id": "264",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "WoodhAveen Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G12",
+      "name": "Grand Av-Newtown",
+      "display": "Grand Ave-Newtown",
+      "borough": "Queens",
+      "complex_id": "265",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "Grand Ave-Newtown"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G13",
+      "name": "Elmhurst Av",
+      "display": "Elmhurst Ave",
+      "borough": "Queens",
+      "complex_id": "266",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "Elmhurst Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G14",
+      "name": "Jackson Hts-Roosevelt Av",
+      "display": "Jackson Hts-Roosevelt Ave",
+      "borough": "Queens",
+      "complex_id": "616",
+      "lines": [
+        "E",
+        "F",
+        "FX",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "Jackson Hts-Roosevelt Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G15",
+      "name": "65 St",
+      "display": "65 St",
+      "borough": "Queens",
+      "complex_id": "268",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "65 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G16",
+      "name": "Northern Blvd",
+      "display": "Northern Blvd",
+      "borough": "Queens",
+      "complex_id": "269",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "Northern Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G18",
+      "name": "46 St",
+      "display": "46 St",
+      "borough": "Queens",
+      "complex_id": "270",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "46 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G19",
+      "name": "Steinway St",
+      "display": "Steinway St",
+      "borough": "Queens",
+      "complex_id": "271",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "Steinway St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G20",
+      "name": "36 St",
+      "display": "36 St (Queens, Queens Blvd)",
+      "borough": "Queens",
+      "complex_id": "272",
+      "lines": [
+        "E",
+        "F",
+        "M",
+        "R"
+      ],
+      "aliases": [
+        "36 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G21",
+      "name": "Queens Plaza",
+      "display": "Queens Plaza",
+      "borough": "Queens",
+      "complex_id": "273",
+      "lines": [
+        "E",
+        "F",
+        "FX",
+        "R"
+      ],
+      "aliases": [
+        "Queens Plaza"
+      ],
+      "historical_lines": [
+        "M"
+      ]
+    },
+    {
+      "id": "G22",
+      "name": "Court Sq",
+      "display": "Court Sq",
+      "borough": "Queens",
+      "complex_id": "606",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Court Sq"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G24",
+      "name": "21 St",
+      "display": "21 St",
+      "borough": "Queens",
+      "complex_id": "282",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "21 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G26",
+      "name": "Greenpoint Av",
+      "display": "Greenpoint Ave",
+      "borough": "Brooklyn",
+      "complex_id": "283",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Greenpoint Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G28",
+      "name": "Nassau Av",
+      "display": "Nassau Ave",
+      "borough": "Brooklyn",
+      "complex_id": "284",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Nassau Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G29",
+      "name": "Metropolitan Av",
+      "display": "Metropolitan Ave",
+      "borough": "Brooklyn",
+      "complex_id": "629",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Metropolitan Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G30",
+      "name": "Broadway",
+      "display": "Broadway",
+      "borough": "Brooklyn",
+      "complex_id": "286",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Broadway"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G31",
+      "name": "Flushing Av",
+      "display": "Flushing Ave",
+      "borough": "Brooklyn",
+      "complex_id": "287",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Flushing Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G32",
+      "name": "Myrtle-Willoughby Avs",
+      "display": "Myrtle-Willoughby Aves",
+      "borough": "Brooklyn",
+      "complex_id": "288",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Myrtle-Willoughby Aves"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G33",
+      "name": "Bedford-Nostrand Avs",
+      "display": "Bedford-Nostrand Aves",
+      "borough": "Brooklyn",
+      "complex_id": "289",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Bedford-Nostrand Aves"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G34",
+      "name": "Classon Av",
+      "display": "Classon Ave",
+      "borough": "Brooklyn",
+      "complex_id": "290",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Classon Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G35",
+      "name": "Clinton-Washington Avs",
+      "display": "Clinton-Washington Aves",
+      "borough": "Brooklyn",
+      "complex_id": "291",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Clinton-Washington Aves"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "G36",
+      "name": "Fulton St",
+      "display": "Fulton St",
+      "borough": "Brooklyn",
+      "complex_id": "292",
+      "lines": [
+        "G"
+      ],
+      "aliases": [
+        "Fulton St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H01",
+      "name": "Aqueduct Racetrack",
+      "display": "Aqueduct Racetrack",
+      "borough": "Queens",
+      "complex_id": "196",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Aqueduct Racetrack"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H02",
+      "name": "Aqueduct-N Conduit Av",
+      "display": "Aqueduct-N Conduit Ave",
+      "borough": "Queens",
+      "complex_id": "197",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Aqueduct-N Conduit Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H03",
+      "name": "Howard Beach-JFK Airport",
+      "display": "Howard Beach-JFK Airport",
+      "borough": "Queens",
+      "complex_id": "198",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Howard Beach-JFK Airport"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H04",
+      "name": "Broad Channel",
+      "display": "Broad Channel",
+      "borough": "Queens",
+      "complex_id": "199",
+      "lines": [
+        "A",
+        "S"
+      ],
+      "aliases": [
+        "Broad Channel"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H06",
+      "name": "Beach 67 St",
+      "display": "Beach 67 St",
+      "borough": "Queens",
+      "complex_id": "204",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Beach 67 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H07",
+      "name": "Beach 60 St",
+      "display": "Beach 60 St",
+      "borough": "Queens",
+      "complex_id": "205",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Beach 60 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H08",
+      "name": "Beach 44 St",
+      "display": "Beach 44 St",
+      "borough": "Queens",
+      "complex_id": "206",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Beach 44 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H09",
+      "name": "Beach 36 St",
+      "display": "Beach 36 St",
+      "borough": "Queens",
+      "complex_id": "207",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Beach 36 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H10",
+      "name": "Beach 25 St",
+      "display": "Beach 25 St",
+      "borough": "Queens",
+      "complex_id": "208",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Beach 25 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H11",
+      "name": "Far Rockaway-Mott Av",
+      "display": "Far Rockaway-Mott Ave",
+      "borough": "Queens",
+      "complex_id": "209",
+      "lines": [
+        "A"
+      ],
+      "aliases": [
+        "Far Rockaway-Mott Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H12",
+      "name": "Beach 90 St",
+      "display": "Beach 90 St",
+      "borough": "Queens",
+      "complex_id": "200",
+      "lines": [
+        "A",
+        "S"
+      ],
+      "aliases": [
+        "Beach 90 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H13",
+      "name": "Beach 98 St",
+      "display": "Beach 98 St",
+      "borough": "Queens",
+      "complex_id": "201",
+      "lines": [
+        "A",
+        "S"
+      ],
+      "aliases": [
+        "Beach 98 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H14",
+      "name": "Beach 105 St",
+      "display": "Beach 105 St",
+      "borough": "Queens",
+      "complex_id": "202",
+      "lines": [
+        "A",
+        "S"
+      ],
+      "aliases": [
+        "Beach 105 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "H15",
+      "name": "Rockaway Park-Beach 116 St",
+      "display": "Rockaway Park-Beach 116 St",
+      "borough": "Queens",
+      "complex_id": "203",
+      "lines": [
+        "A",
+        "S"
+      ],
+      "aliases": [
+        "Rockaway Park-Beach 116 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J12",
+      "name": "121 St",
+      "display": "121 St",
+      "borough": "Queens",
+      "complex_id": "80",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "121 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J13",
+      "name": "111 St",
+      "display": "111 St",
+      "borough": "Queens",
+      "complex_id": "81",
+      "lines": [
+        "J"
+      ],
+      "aliases": [
+        "111 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J14",
+      "name": "104 St",
+      "display": "104 St",
+      "borough": "Queens",
+      "complex_id": "82",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "104 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J15",
+      "name": "Woodhaven Blvd",
+      "display": "Woodhaven Blvd",
+      "borough": "Queens",
+      "complex_id": "83",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "WoodhAveen Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J16",
+      "name": "85 St-Forest Pkwy",
+      "display": "85 St-Forest Pkwy",
+      "borough": "Queens",
+      "complex_id": "84",
+      "lines": [
+        "J"
+      ],
+      "aliases": [
+        "85 St-Forest Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J17",
+      "name": "75 St-Elderts Ln",
+      "display": "75 St-Elderts Ln",
+      "borough": "Queens",
+      "complex_id": "85",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "75 St-Elderts Ln"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J19",
+      "name": "Cypress Hills",
+      "display": "Cypress Hills",
+      "borough": "Brooklyn",
+      "complex_id": "86",
+      "lines": [
+        "J"
+      ],
+      "aliases": [
+        "Cypress Hills"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J20",
+      "name": "Crescent St",
+      "display": "Crescent St",
+      "borough": "Brooklyn",
+      "complex_id": "87",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Crescent St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J21",
+      "name": "Norwood Av",
+      "display": "Norwood Ave",
+      "borough": "Brooklyn",
+      "complex_id": "88",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Norwood Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J22",
+      "name": "Cleveland St",
+      "display": "Cleveland St",
+      "borough": "Brooklyn",
+      "complex_id": "89",
+      "lines": [
+        "J"
+      ],
+      "aliases": [
+        "Cleveland St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J23",
+      "name": "Van Siclen Av",
+      "display": "Van Siclen Ave",
+      "borough": "Brooklyn",
+      "complex_id": "90",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Van Siclen Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J24",
+      "name": "Alabama Av",
+      "display": "Alabama Ave",
+      "borough": "Brooklyn",
+      "complex_id": "91",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Alabama Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J27",
+      "name": "Broadway Junction",
+      "display": "Broadway Junction",
+      "borough": "Brooklyn",
+      "complex_id": "621",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Broadway Junction"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J28",
+      "name": "Chauncey St",
+      "display": "Chauncey St",
+      "borough": "Brooklyn",
+      "complex_id": "93",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Chauncey St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J29",
+      "name": "Halsey St",
+      "display": "Halsey St",
+      "borough": "Brooklyn",
+      "complex_id": "94",
+      "lines": [
+        "J"
+      ],
+      "aliases": [
+        "Halsey St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J30",
+      "name": "Gates Av",
+      "display": "Gates Ave",
+      "borough": "Brooklyn",
+      "complex_id": "95",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Gates Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "J31",
+      "name": "Kosciuszko St",
+      "display": "Kosciuszko St",
+      "borough": "Brooklyn",
+      "complex_id": "96",
+      "lines": [
+        "J"
+      ],
+      "aliases": [
+        "Kosciuszko St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L01",
+      "name": "8 Av",
+      "display": "8 Ave",
+      "borough": "Manhattan",
+      "complex_id": "618",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "8 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L02",
+      "name": "6 Av",
+      "display": "6 Ave",
+      "borough": "Manhattan",
+      "complex_id": "601",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "6 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L03",
+      "name": "14 St-Union Sq",
+      "display": "14 St-Union Sq",
+      "borough": "Manhattan",
+      "complex_id": "602",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "14 St-Union Sq"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L05",
+      "name": "3 Av",
+      "display": "3 Ave",
+      "borough": "Manhattan",
+      "complex_id": "118",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "3 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L06",
+      "name": "1 Av",
+      "display": "1 Ave",
+      "borough": "Manhattan",
+      "complex_id": "119",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "1 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L08",
+      "name": "Bedford Av",
+      "display": "Bedford Ave",
+      "borough": "Brooklyn",
+      "complex_id": "120",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Bedford Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L10",
+      "name": "Lorimer St",
+      "display": "Lorimer St",
+      "borough": "Brooklyn",
+      "complex_id": "629",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Lorimer St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L11",
+      "name": "Graham Av",
+      "display": "Graham Ave",
+      "borough": "Brooklyn",
+      "complex_id": "122",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Graham Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L12",
+      "name": "Grand St",
+      "display": "Grand St",
+      "borough": "Brooklyn",
+      "complex_id": "123",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Grand St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L13",
+      "name": "Montrose Av",
+      "display": "Montrose Ave",
+      "borough": "Brooklyn",
+      "complex_id": "124",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Montrose Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L14",
+      "name": "Morgan Av",
+      "display": "Morgan Ave",
+      "borough": "Brooklyn",
+      "complex_id": "125",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Morgan Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L15",
+      "name": "Jefferson St",
+      "display": "Jefferson St",
+      "borough": "Brooklyn",
+      "complex_id": "126",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Jefferson St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L16",
+      "name": "DeKalb Av",
+      "display": "DeKalb Ave",
+      "borough": "Brooklyn",
+      "complex_id": "127",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "DeKalb Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L17",
+      "name": "Myrtle-Wyckoff Avs",
+      "display": "Myrtle-Wyckoff Aves",
+      "borough": "Brooklyn",
+      "complex_id": "630",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Myrtle-Wyckoff Aves"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L19",
+      "name": "Halsey St",
+      "display": "Halsey St",
+      "borough": "Queens",
+      "complex_id": "129",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Halsey St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L20",
+      "name": "Wilson Av",
+      "display": "Wilson Ave",
+      "borough": "Brooklyn",
+      "complex_id": "130",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Wilson Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L21",
+      "name": "Bushwick Av-Aberdeen St",
+      "display": "Bushwick Ave-Aberdeen St",
+      "borough": "Brooklyn",
+      "complex_id": "131",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Bushwick Ave-Aberdeen St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L22",
+      "name": "Broadway Junction",
+      "display": "Broadway Junction",
+      "borough": "Brooklyn",
+      "complex_id": "621",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Broadway Junction"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L24",
+      "name": "Atlantic Av",
+      "display": "Atlantic Ave",
+      "borough": "Brooklyn",
+      "complex_id": "133",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Atlantic Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L25",
+      "name": "Sutter Av",
+      "display": "Sutter Ave",
+      "borough": "Brooklyn",
+      "complex_id": "134",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Sutter Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L26",
+      "name": "Livonia Av",
+      "display": "Livonia Ave",
+      "borough": "Brooklyn",
+      "complex_id": "135",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Livonia Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L27",
+      "name": "New Lots Av",
+      "display": "New Lots Ave",
+      "borough": "Brooklyn",
+      "complex_id": "136",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "New Lots Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L28",
+      "name": "East 105 St",
+      "display": "East 105 St",
+      "borough": "Brooklyn",
+      "complex_id": "137",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "East 105 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "L29",
+      "name": "Canarsie-Rockaway Pkwy",
+      "display": "Canarsie-Rockaway Pkwy",
+      "borough": "Brooklyn",
+      "complex_id": "138",
+      "lines": [
+        "L"
+      ],
+      "aliases": [
+        "Canarsie-Rockaway Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M01",
+      "name": "Middle Village-Metropolitan Av",
+      "display": "Middle Village-Metropolitan Ave",
+      "borough": "Queens",
+      "complex_id": "108",
+      "lines": [
+        "M"
+      ],
+      "aliases": [
+        "Middle Village-Metropolitan Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M04",
+      "name": "Fresh Pond Rd",
+      "display": "Fresh Pond Rd",
+      "borough": "Queens",
+      "complex_id": "109",
+      "lines": [
+        "M"
+      ],
+      "aliases": [
+        "Fresh Pond Rd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M05",
+      "name": "Forest Av",
+      "display": "Forest Ave",
+      "borough": "Queens",
+      "complex_id": "110",
+      "lines": [
+        "M"
+      ],
+      "aliases": [
+        "Forest Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M06",
+      "name": "Seneca Av",
+      "display": "Seneca Ave",
+      "borough": "Queens",
+      "complex_id": "111",
+      "lines": [
+        "M"
+      ],
+      "aliases": [
+        "Seneca Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M08",
+      "name": "Myrtle-Wyckoff Avs",
+      "display": "Myrtle-Wyckoff Aves",
+      "borough": "Brooklyn",
+      "complex_id": "630",
+      "lines": [
+        "M"
+      ],
+      "aliases": [
+        "Myrtle-Wyckoff Aves"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M09",
+      "name": "Knickerbocker Av",
+      "display": "Knickerbocker Ave",
+      "borough": "Brooklyn",
+      "complex_id": "113",
+      "lines": [
+        "M"
+      ],
+      "aliases": [
+        "Knickerbocker Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M10",
+      "name": "Central Av",
+      "display": "Central Ave",
+      "borough": "Brooklyn",
+      "complex_id": "114",
+      "lines": [
+        "M"
+      ],
+      "aliases": [
+        "Central Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M11",
+      "name": "Myrtle Av",
+      "display": "Myrtle Ave",
+      "borough": "Brooklyn",
+      "complex_id": "97",
+      "lines": [
+        "J",
+        "M",
+        "Z"
+      ],
+      "aliases": [
+        "Myrtle Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M12",
+      "name": "Flushing Av",
+      "display": "Flushing Ave",
+      "borough": "Brooklyn",
+      "complex_id": "98",
+      "lines": [
+        "J",
+        "M"
+      ],
+      "aliases": [
+        "Flushing Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M13",
+      "name": "Lorimer St",
+      "display": "Lorimer St",
+      "borough": "Brooklyn",
+      "complex_id": "99",
+      "lines": [
+        "J",
+        "M"
+      ],
+      "aliases": [
+        "Lorimer St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M14",
+      "name": "Hewes St",
+      "display": "Hewes St",
+      "borough": "Brooklyn",
+      "complex_id": "100",
+      "lines": [
+        "J",
+        "M"
+      ],
+      "aliases": [
+        "Hewes St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M16",
+      "name": "Marcy Av",
+      "display": "Marcy Ave",
+      "borough": "Brooklyn",
+      "complex_id": "101",
+      "lines": [
+        "J",
+        "M",
+        "Z"
+      ],
+      "aliases": [
+        "Marcy Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M18",
+      "name": "Delancey St-Essex St",
+      "display": "Delancey St-Essex St",
+      "borough": "Manhattan",
+      "complex_id": "625",
+      "lines": [
+        "J",
+        "M",
+        "Z"
+      ],
+      "aliases": [
+        "Delancey St-Essex St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M19",
+      "name": "Bowery",
+      "display": "Bowery",
+      "borough": "Manhattan",
+      "complex_id": "103",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Bowery"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M20",
+      "name": "Canal St",
+      "display": "Canal St",
+      "borough": "Manhattan",
+      "complex_id": "623",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Canal St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M21",
+      "name": "Chambers St",
+      "display": "Chambers St",
+      "borough": "Manhattan",
+      "complex_id": "622",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Chambers St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M22",
+      "name": "Fulton St",
+      "display": "Fulton St",
+      "borough": "Manhattan",
+      "complex_id": "628",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Fulton St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "M23",
+      "name": "Broad St",
+      "display": "Broad St",
+      "borough": "Manhattan",
+      "complex_id": "107",
+      "lines": [
+        "J",
+        "Z"
+      ],
+      "aliases": [
+        "Broad St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "N02",
+      "name": "8 Av",
+      "display": "8 Ave",
+      "borough": "Brooklyn",
+      "complex_id": "71",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "8 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "N03",
+      "name": "Fort Hamilton Pkwy",
+      "display": "Fort Hamilton Pkwy",
+      "borough": "Brooklyn",
+      "complex_id": "72",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "Fort Hamilton Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "N04",
+      "name": "New Utrecht Av",
+      "display": "New Utrecht Ave",
+      "borough": "Brooklyn",
+      "complex_id": "615",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "New Utrecht Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "N05",
+      "name": "18 Av",
+      "display": "18 Ave",
+      "borough": "Brooklyn",
+      "complex_id": "74",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "18 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "N06",
+      "name": "20 Av",
+      "display": "20 Ave",
+      "borough": "Brooklyn",
+      "complex_id": "75",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "20 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "N07",
+      "name": "Bay Pkwy",
+      "display": "Bay Pkwy (Brooklyn, Sea Beach)",
+      "borough": "Brooklyn",
+      "complex_id": "76",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "Bay Pkwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "N08",
+      "name": "Kings Hwy",
+      "display": "Kings Hwy",
+      "borough": "Brooklyn",
+      "complex_id": "77",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "Kings Hwy"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "N09",
+      "name": "Avenue U",
+      "display": "Avenue U",
+      "borough": "Brooklyn",
+      "complex_id": "78",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "Aveenue U"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "N10",
+      "name": "86 St",
+      "display": "86 St (Brooklyn, Sea Beach)",
+      "borough": "Brooklyn",
+      "complex_id": "79",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [],
+      "historical_lines": []
+    },
+    {
+      "id": "Q01",
+      "name": "Canal St",
+      "display": "Canal St",
+      "borough": "Manhattan",
+      "complex_id": "623",
+      "lines": [
+        "N",
+        "Q"
+      ],
+      "aliases": [
+        "Canal St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "Q03",
+      "name": "72 St",
+      "display": "72 St",
+      "borough": "Manhattan",
+      "complex_id": "477",
+      "lines": [
+        "N",
+        "Q",
+        "R"
+      ],
+      "aliases": [
+        "72 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "Q04",
+      "name": "86 St",
+      "display": "86 St (Manhattan, Second Av)",
+      "borough": "Manhattan",
+      "complex_id": "476",
+      "lines": [
+        "N",
+        "Q",
+        "R"
+      ],
+      "aliases": [
+        "86 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "Q05",
+      "name": "96 St",
+      "display": "96 St",
+      "borough": "Manhattan",
+      "complex_id": "475",
+      "lines": [
+        "N",
+        "Q",
+        "R"
+      ],
+      "aliases": [
+        "96 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R01",
+      "name": "Astoria-Ditmars Blvd",
+      "display": "Astoria-Ditmars Blvd",
+      "borough": "Queens",
+      "complex_id": "1",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "Astoria-Ditmars Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R03",
+      "name": "Astoria Blvd",
+      "display": "Astoria Blvd",
+      "borough": "Queens",
+      "complex_id": "2",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "Astoria Blvd"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R04",
+      "name": "30 Av",
+      "display": "30 Ave",
+      "borough": "Queens",
+      "complex_id": "3",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "30 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R05",
+      "name": "Broadway",
+      "display": "Broadway",
+      "borough": "Queens",
+      "complex_id": "4",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "Broadway"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R06",
+      "name": "36 Av",
+      "display": "36 Ave",
+      "borough": "Queens",
+      "complex_id": "5",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "36 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R08",
+      "name": "39 Av-Dutch Kills",
+      "display": "39 Ave-Dutch Kills",
+      "borough": "Queens",
+      "complex_id": "6",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "39 Ave-Dutch Kills"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R09",
+      "name": "Queensboro Plaza",
+      "display": "Queensboro Plaza",
+      "borough": "Queens",
+      "complex_id": "461",
+      "lines": [
+        "N",
+        "W"
+      ],
+      "aliases": [
+        "Queensboro Plaza"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R11",
+      "name": "Lexington Av/59 St",
+      "display": "Lexington Ave/59 St",
+      "borough": "Manhattan",
+      "complex_id": "613",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Lexington Ave/59 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R13",
+      "name": "5 Av/59 St",
+      "display": "5 Ave/59 St",
+      "borough": "Manhattan",
+      "complex_id": "8",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "5 Ave/59 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R14",
+      "name": "57 St-7 Av",
+      "display": "57 St-7 Ave",
+      "borough": "Manhattan",
+      "complex_id": "9",
+      "lines": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "57 St-7 Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R15",
+      "name": "49 St",
+      "display": "49 St",
+      "borough": "Manhattan",
+      "complex_id": "10",
+      "lines": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "49 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R16",
+      "name": "Times Sq-42 St",
+      "display": "Times Sq-42 St",
+      "borough": "Manhattan",
+      "complex_id": "611",
+      "lines": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Times Sq-42 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R17",
+      "name": "34 St-Herald Sq",
+      "display": "34 St-Herald Sq",
+      "borough": "Manhattan",
+      "complex_id": "607",
+      "lines": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "34 St-Herald Sq"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R18",
+      "name": "28 St",
+      "display": "28 St",
+      "borough": "Manhattan",
+      "complex_id": "13",
+      "lines": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "28 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R19",
+      "name": "23 St",
+      "display": "23 St",
+      "borough": "Manhattan",
+      "complex_id": "14",
+      "lines": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "23 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R20",
+      "name": "14 St-Union Sq",
+      "display": "14 St-Union Sq",
+      "borough": "Manhattan",
+      "complex_id": "602",
+      "lines": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "14 St-Union Sq"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R21",
+      "name": "8 St-NYU",
+      "display": "8 St-NYU",
+      "borough": "Manhattan",
+      "complex_id": "16",
+      "lines": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "8 St-NYU"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R22",
+      "name": "Prince St",
+      "display": "Prince St",
+      "borough": "Manhattan",
+      "complex_id": "17",
+      "lines": [
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Prince St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R23",
+      "name": "Canal St",
+      "display": "Canal St",
+      "borough": "Manhattan",
+      "complex_id": "623",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Canal St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R24",
+      "name": "City Hall",
+      "display": "City Hall",
+      "borough": "Manhattan",
+      "complex_id": "20",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "City Hall"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R25",
+      "name": "Cortlandt St",
+      "display": "Cortlandt St",
+      "borough": "Manhattan",
+      "complex_id": "624",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Cortlandt St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R26",
+      "name": "Rector St",
+      "display": "Rector St",
+      "borough": "Manhattan",
+      "complex_id": "22",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Rector St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R27",
+      "name": "Whitehall St-South Ferry",
+      "display": "Whitehall St-South Ferry",
+      "borough": "Manhattan",
+      "complex_id": "635",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Whitehall St-South Ferry"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R28",
+      "name": "Court St",
+      "display": "Court St",
+      "borough": "Brooklyn",
+      "complex_id": "620",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Court St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R29",
+      "name": "Jay St-MetroTech",
+      "display": "Jay St-MetroTech",
+      "borough": "Brooklyn",
+      "complex_id": "636",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Jay St-MetroTech"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R30",
+      "name": "DeKalb Av",
+      "display": "DeKalb Ave",
+      "borough": "Brooklyn",
+      "complex_id": "26",
+      "lines": [
+        "B",
+        "D",
+        "N",
+        "Q",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "DeKalb Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R31",
+      "name": "Atlantic Av-Barclays Ctr",
+      "display": "Atlantic Ave-Barclays Ctr",
+      "borough": "Brooklyn",
+      "complex_id": "617",
+      "lines": [
+        "D",
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Atlantic Ave-Barclays Ctr"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R32",
+      "name": "Union St",
+      "display": "Union St",
+      "borough": "Brooklyn",
+      "complex_id": "28",
+      "lines": [
+        "D",
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Union St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R33",
+      "name": "4 Av-9 St",
+      "display": "4 Ave-9 St",
+      "borough": "Brooklyn",
+      "complex_id": "608",
+      "lines": [
+        "D",
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "4 Ave-9 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R34",
+      "name": "Prospect Av",
+      "display": "Prospect Ave",
+      "borough": "Brooklyn",
+      "complex_id": "30",
+      "lines": [
+        "D",
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "Prospect Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R35",
+      "name": "25 St",
+      "display": "25 St",
+      "borough": "Brooklyn",
+      "complex_id": "31",
+      "lines": [
+        "D",
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "25 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R36",
+      "name": "36 St",
+      "display": "36 St (Brooklyn, 4th Av)",
+      "borough": "Brooklyn",
+      "complex_id": "32",
+      "lines": [
+        "D",
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "36 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R39",
+      "name": "45 St",
+      "display": "45 St",
+      "borough": "Brooklyn",
+      "complex_id": "33",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "45 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R40",
+      "name": "53 St",
+      "display": "53 St",
+      "borough": "Brooklyn",
+      "complex_id": "34",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "53 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R41",
+      "name": "59 St",
+      "display": "59 St",
+      "borough": "Brooklyn",
+      "complex_id": "35",
+      "lines": [
+        "N",
+        "R",
+        "W"
+      ],
+      "aliases": [
+        "59 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R42",
+      "name": "Bay Ridge Av",
+      "display": "Bay Ridge Ave",
+      "borough": "Brooklyn",
+      "complex_id": "36",
+      "lines": [
+        "R"
+      ],
+      "aliases": [
+        "Bay Ridge Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R43",
+      "name": "77 St",
+      "display": "77 St",
+      "borough": "Brooklyn",
+      "complex_id": "37",
+      "lines": [
+        "R"
+      ],
+      "aliases": [
+        "77 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "R44",
+      "name": "86 St",
+      "display": "86 St (Brooklyn, 4th Av)",
+      "borough": "Brooklyn",
+      "complex_id": "38",
+      "lines": [
+        "R"
+      ],
+      "aliases": [],
+      "historical_lines": []
+    },
+    {
+      "id": "R45",
+      "name": "Bay Ridge-95 St",
+      "display": "Bay Ridge-95 St",
+      "borough": "Brooklyn",
+      "complex_id": "39",
+      "lines": [
+        "R"
+      ],
+      "aliases": [
+        "Bay Ridge-95 St"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S01",
+      "name": "Franklin Av",
+      "display": "Franklin Ave",
+      "borough": "Brooklyn",
+      "complex_id": "627",
+      "lines": [
+        "S"
+      ],
+      "aliases": [
+        "Franklin Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S03",
+      "name": "Park Pl",
+      "display": "Park Pl",
+      "borough": "Brooklyn",
+      "complex_id": "141",
+      "lines": [
+        "S"
+      ],
+      "aliases": [
+        "Park Pl"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S04",
+      "name": "Botanic Garden",
+      "display": "Botanic Garden",
+      "borough": "Brooklyn",
+      "complex_id": "626",
+      "lines": [
+        "S"
+      ],
+      "aliases": [
+        "Botanic Garden"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S09",
+      "name": "Tottenville",
+      "display": "Tottenville",
+      "borough": "Staten Island",
+      "complex_id": "522",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Tottenville"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S11",
+      "name": "Arthur Kill",
+      "display": "Arthur Kill",
+      "borough": "Staten Island",
+      "complex_id": "523",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Arthur Kill"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S13",
+      "name": "Richmond Valley",
+      "display": "Richmond Valley",
+      "borough": "Staten Island",
+      "complex_id": "519",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Richmond Valley"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S14",
+      "name": "Pleasant Plains",
+      "display": "Pleasant Plains",
+      "borough": "Staten Island",
+      "complex_id": "518",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Pleasant Plains"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S15",
+      "name": "Prince's Bay",
+      "display": "Prince's Bay",
+      "borough": "Staten Island",
+      "complex_id": "517",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Prince's Bay"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S16",
+      "name": "Huguenot",
+      "display": "Huguenot",
+      "borough": "Staten Island",
+      "complex_id": "516",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Huguenot"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S17",
+      "name": "Annadale",
+      "display": "Annadale",
+      "borough": "Staten Island",
+      "complex_id": "515",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Annadale"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S18",
+      "name": "Eltingville",
+      "display": "Eltingville",
+      "borough": "Staten Island",
+      "complex_id": "514",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Eltingville"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S19",
+      "name": "Great Kills",
+      "display": "Great Kills",
+      "borough": "Staten Island",
+      "complex_id": "513",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Great Kills"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S20",
+      "name": "Bay Terrace",
+      "display": "Bay Terrace",
+      "borough": "Staten Island",
+      "complex_id": "512",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Bay Terrace"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S21",
+      "name": "Oakwood Heights",
+      "display": "Oakwood Heights",
+      "borough": "Staten Island",
+      "complex_id": "511",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Oakwood Heights"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S22",
+      "name": "New Dorp",
+      "display": "New Dorp",
+      "borough": "Staten Island",
+      "complex_id": "510",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "New Dorp"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S23",
+      "name": "Grant City",
+      "display": "Grant City",
+      "borough": "Staten Island",
+      "complex_id": "509",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Grant City"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S24",
+      "name": "Jefferson Av",
+      "display": "Jefferson Ave",
+      "borough": "Staten Island",
+      "complex_id": "508",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Jefferson Ave"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S25",
+      "name": "Dongan Hills",
+      "display": "Dongan Hills",
+      "borough": "Staten Island",
+      "complex_id": "507",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Dongan Hills"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S26",
+      "name": "Old Town",
+      "display": "Old Town",
+      "borough": "Staten Island",
+      "complex_id": "506",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Old Town"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S27",
+      "name": "Grasmere",
+      "display": "Grasmere",
+      "borough": "Staten Island",
+      "complex_id": "505",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Grasmere"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S28",
+      "name": "Clifton",
+      "display": "Clifton",
+      "borough": "Staten Island",
+      "complex_id": "504",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Clifton"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S29",
+      "name": "Stapleton",
+      "display": "Stapleton",
+      "borough": "Staten Island",
+      "complex_id": "503",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Stapleton"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S30",
+      "name": "Tompkinsville",
+      "display": "Tompkinsville",
+      "borough": "Staten Island",
+      "complex_id": "502",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "Tompkinsville"
+      ],
+      "historical_lines": []
+    },
+    {
+      "id": "S31",
+      "name": "St George",
+      "display": "St George",
+      "borough": "Staten Island",
+      "complex_id": "501",
+      "lines": [
+        "SIR"
+      ],
+      "aliases": [
+        "St George"
+      ],
+      "historical_lines": []
     }
+  ]
 }

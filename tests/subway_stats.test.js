@@ -6,7 +6,7 @@ const vm = require('node:vm');
 
 const source = fs.readFileSync(path.join(__dirname, '../subway/stats/stats.js'), 'utf8');
 
-function createPage() {
+function createPage({ chartAvailable = true } = {}) {
     let now = '2026-03-08T04:30:00Z';
     const captured = {};
     const title = { textContent: '' };
@@ -33,14 +33,19 @@ function createPage() {
         Chart: FakeChart,
         Date: FakeDate,
         Intl,
+        URLSearchParams,
         console: { log() {}, error() {} },
         window: { location: {}, matchMedia: () => ({ matches: true }) },
         document: {
-            addEventListener() {},
+            addEventListener(name, callback) {
+                if (name === 'DOMContentLoaded') captured.domReady = callback;
+            },
+            querySelectorAll: () => captured.wrappers || [],
             getElementById: id => id === 'ridesOverTimeChart' ? canvas : title
         },
         captured
     });
+    if (!chartAvailable) delete context.Chart;
     vm.runInContext(source, context);
     return {
         context,
@@ -49,6 +54,91 @@ function createPage() {
         run(code) { return vm.runInContext(code, context); }
     };
 }
+
+test('official transfer complexes combine lines without merging nearby stations', async () => {
+    const page = createPage();
+    const catalog = JSON.parse(fs.readFileSync(
+        path.join(__dirname, '../data/transfer_stations.json'), 'utf8'
+    ));
+    page.context.fetch = async () => ({ ok: true, json: async () => catalog });
+    await page.run('loadTransferStations()');
+    const data = page.run(`consolidateStopsByLines([
+        {stop_name:'Graham Ave', line:'L', count:4},
+        {stop_name:'14 St', line:'F', count:2},
+        {stop_name:'6 Ave', line:'L', count:2},
+        {stop_name:'14 St-Union Sq', line:'L', count:1},
+        {stop_name:'14 St-Union Sq', line:'4', count:1},
+        {stop_name:'East Broadway', line:'F', count:2},
+        {stop_name:'Jefferson St', line:'L', count:2}
+    ], [])`);
+    const counts = Object.fromEntries(plain(data).map(item => [item.stop_name, item.count]));
+    assert.equal(counts['14 St/6 Ave'], 4);
+    assert.equal(counts['14 St-Union Sq'], 2);
+    assert.equal(counts['Graham Ave'], 4);
+    assert.equal(page.run("getStationBorough('6 Ave', 'L')"), 'Manhattan');
+    assert.equal(page.run("getStationBorough('Graham Ave', 'L')"), 'Brooklyn');
+    assert.equal(page.run("getStationBorough('36 Ave', 'N')"), 'Queens');
+    assert.equal(page.run("findStation('36 St', 'R')"), null);
+    assert.equal(page.run("getStationBorough('36 St (Brooklyn, 4th Av)', 'R')"), 'Brooklyn');
+    assert.equal(page.run("getStationBorough('36 St (Queens, Queens Blvd)', 'R')"), 'Queens');
+    assert.equal(page.run("findStation('5 Ave/53 St', 'M').id"), 'F12');
+    assert.equal(page.run("findStation('14 St-Union Sq extra', 'L')"), null);
+    assert.notEqual(page.run("findTransferComplex('14 St', 'A').id"),
+        page.run("findTransferComplex('14 St', 'F').id"));
+    for (const line of ['L', '4', '5', '6', 'N', 'Q', 'R', 'W']) {
+        assert.equal(page.run(`findTransferComplex('14 St-Union Sq', '${line}').id`), '602');
+    }
+});
+
+test('visit and transfer counts use the line associated with each ride', async () => {
+    const page = createPage();
+    const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/transfer_stations.json'), 'utf8'));
+    page.context.fetch = async () => ({ ok: true, json: async () => catalog });
+    await page.run('loadTransferStations()');
+    page.run(`captured.rides = [
+        {line:'L', board_stop:'6 Ave', depart_stop:'Graham Ave', transferred:false},
+        {line:'L', board_stop:'Graham Ave', depart_stop:'6 Ave', transferred:true},
+        {line:'F', board_stop:'14 St', depart_stop:'East Broadway', transferred:false},
+        {line:'F', board_stop:'East Broadway', depart_stop:'14 St', transferred:true}
+    ]`);
+    const visits = plain(page.run('consolidateStopsByLines(countStopsByLine(captured.rides))'));
+    const transfers = plain(page.run('consolidateStopsByLines(countStopsByLine(captured.rides, true))'));
+    assert.equal(visits.find(item => item.stop_name === '14 St/6 Ave').count, 4);
+    assert.equal(transfers.find(item => item.stop_name === '14 St/6 Ave').count, 2);
+});
+
+test('every station offered by the ride form resolves to one official complex', async () => {
+    const page = createPage();
+    const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/transfer_stations.json'), 'utf8'));
+    const stops = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/stops.json'), 'utf8'));
+    page.context.fetch = async () => ({ ok: true, json: async () => catalog });
+    await page.run('loadTransferStations()');
+    page.context.options = stops;
+    const unresolved = page.run(`Object.entries(options).flatMap(([line, names]) =>
+        names.filter(name => !findStation(name, line)).map(name => line + ': ' + name)
+    )`);
+    assert.deepEqual(plain(unresolved), []);
+});
+
+test('all pages of rides are loaded for complete chart totals', async () => {
+    const page = createPage();
+    page.context.fetch = async url => {
+        const pageNumber = new URL(url).searchParams.get('page');
+        return { ok: true, json: async () => ({
+            rides: [{ marker: pageNumber }], pagination: { pages: 2 }
+        }) };
+    };
+    assert.deepEqual(plain(await page.run('loadRides(new URLSearchParams())')), [
+        { marker: '1' }, { marker: '2' }
+    ]);
+});
+
+test('a missing chart library shows an error instead of blank charts', async () => {
+    const page = createPage({ chartAvailable: false });
+    page.captured.wrappers = [{ innerHTML: '' }];
+    await page.captured.domReady();
+    assert.match(page.captured.wrappers[0].innerHTML, /Chart library failed to load/);
+});
 
 function plain(value) {
     return JSON.parse(JSON.stringify(value));
@@ -103,15 +193,17 @@ test('a late response from an earlier filter cannot overwrite the latest results
 
     page.run("currentFilter = 'year'");
     const older = page.run('loadAllData()');
+    await Promise.resolve();
     page.run("currentFilter = 'all'");
     const newer = page.run('loadAllData()');
+    await Promise.resolve();
     const resolveBatch = (offset, marker) => {
-        for (let i = 0; i < 4; i++) {
-            const body = i === 0 ? { rides: [{ marker }] } : [];
+        for (let i = 0; i < 2; i++) {
+            const body = i === 0 ? { rides: [{ marker }], pagination: { pages: 1 } } : [];
             pending[offset + i]({ ok: true, status: 200, json: async () => body });
         }
     };
-    resolveBatch(4, 'new');
+    resolveBatch(2, 'new');
     await newer;
     resolveBatch(0, 'old');
     await older;

@@ -357,7 +357,7 @@
     window.addEventListener('DOMContentLoaded', async () => {
       dateInput.value = todayInNY();
       try {
-        const response = await fetch('../../data/stops.json');
+        const response = await fetch('../../data/stops.json?v=2');
         stopsByLine = await response.json();
       } catch (error) {
         console.error('Failed to load subway data:', error);

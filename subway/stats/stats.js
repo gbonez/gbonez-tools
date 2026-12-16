@@ -83,42 +83,44 @@ const chartTheme = {
     sans: '"DM Sans", Helvetica, sans-serif'
 };
 
-Chart.defaults.font.family = chartTheme.mono;
-Chart.defaults.font.size = 11;
-Chart.defaults.color = chartTheme.ink;
-Chart.defaults.borderColor = chartTheme.rule;
-Chart.defaults.elements.bar.borderRadius = 0;
-Chart.defaults.elements.bar.borderWidth = 0;
-Chart.defaults.elements.arc.borderWidth = 3;
-Chart.defaults.elements.arc.borderColor = chartTheme.panel;
-Chart.defaults.animation = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    ? false
-    : { duration: 400 };
+if (typeof Chart !== 'undefined') {
+    Chart.defaults.font.family = chartTheme.mono;
+    Chart.defaults.font.size = 11;
+    Chart.defaults.color = chartTheme.ink;
+    Chart.defaults.borderColor = chartTheme.rule;
+    Chart.defaults.elements.bar.borderRadius = 0;
+    Chart.defaults.elements.bar.borderWidth = 0;
+    Chart.defaults.elements.arc.borderWidth = 3;
+    Chart.defaults.elements.arc.borderColor = chartTheme.panel;
+    Chart.defaults.animation = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        ? false
+        : { duration: 400 };
 
-Object.assign(Chart.defaults.plugins.tooltip, {
-    backgroundColor: chartTheme.paper,
-    titleColor: '#0b0b0b',
-    bodyColor: '#0b0b0b',
-    borderColor: '#0b0b0b',
-    borderWidth: 1,
-    cornerRadius: 0,
-    caretSize: 0,
-    padding: 10,
-    displayColors: false,
-    titleFont: { family: chartTheme.mono, size: 11, weight: '700' },
-    bodyFont: { family: chartTheme.mono, size: 11 },
-    footerFont: { family: chartTheme.mono, size: 11 }
-});
+    Object.assign(Chart.defaults.plugins.tooltip, {
+        backgroundColor: chartTheme.paper,
+        titleColor: '#0b0b0b',
+        bodyColor: '#0b0b0b',
+        borderColor: '#0b0b0b',
+        borderWidth: 1,
+        cornerRadius: 0,
+        caretSize: 0,
+        padding: 10,
+        displayColors: false,
+        titleFont: { family: chartTheme.mono, size: 11, weight: '700' },
+        bodyFont: { family: chartTheme.mono, size: 11 },
+        footerFont: { family: chartTheme.mono, size: 11 }
+    });
 
-Object.assign(Chart.defaults.plugins.legend.labels, {
-    usePointStyle: true,
-    pointStyle: 'rect',
-    boxWidth: 8,
-    boxHeight: 8,
-    padding: 16,
-    color: chartTheme.ink,
-    font: { family: chartTheme.mono, size: 11 }
-});
+    Object.assign(Chart.defaults.plugins.legend.labels, {
+        usePointStyle: true,
+        pointStyle: 'rect',
+        boxWidth: 8,
+        boxHeight: 8,
+        padding: 16,
+        color: chartTheme.ink,
+        font: { family: chartTheme.mono, size: 11 }
+    });
+}
 
 // Numeric axis: no axis line, faint dotted rules, dim ticks.
 function chartValueScale(extra = {}) {
@@ -260,89 +262,8 @@ const mtaLineColors = {
     'SIR': '#0039A6' // Blue (Staten Island Railway)
 };
 
-// Borough mapping for subway stations
-const boroughMapping = {
-    'Manhattan': [
-        '103 St', '116 St-Columbia University', '125 St', '137 St-City College', '14 St', '14 St-Union Sq',
-        '145 St', '157 St', '168 St-Washington Hts', '18 St', '181 St', '191 St', '207 St', '215 St',
-        '23 St', '231 St', '238 St', '28 St', '34 St-Penn Station', '34 St-Herald Sq', '42 St-Bryant Pk',
-        '47-50 Sts-Rockefeller Ctr', '5 Ave', '5 Ave/53 St', '5 Ave/59 St', '50 St', '51 St', '52 St',
-        '53 St', '57 St', '57 St-7 Ave', '59 St', '59 St-Columbus Circle', '66 St-Lincoln Center',
-        '68 St-Hunter College', '72 St', '77 St', '79 St', '8 St-NYU', '86 St', '96 St',
-        'Astor Pl', 'Bleecker St', 'Bowling Green', 'Broadway-Lafayette St', 'Brooklyn Bridge-City Hall',
-        'Canal St', 'Cathedral Pkwy (110 St)', 'Central Park North (110 St)', 'Chambers St',
-        'Christopher St-Stonewall', 'City Hall', 'Cortlandt St', 'Delancey St-Essex St', 'Dyckman St',
-        'East Broadway', 'Franklin St', 'Fulton St', 'Grand Central-42 St', 'Houston St', 'Lexington Ave/53 St',
-        'Lexington Ave/63 St', 'Marble Hill-225 St', 'Rector St', 'South Ferry', 'Spring St',
-        'Times Sq-42 St', 'Van Cortlandt Park-242 St', 'W 4 St-Wash Sq', 'Wall St', 'WTC Cortlandt',
-        'Whitehall St-South Ferry', 'World Trade Center', '33 St', '116 St', '135 St', 'Harlem-148 St',
-        '2 Ave', '7 Ave', 'Bowery'
-    ],
-    'Brooklyn': [
-        'Atlantic Ave-Barclays Ctr', 'Bergen St', 'Beverly Rd', 'Borough Hall', 'Church Ave', 'Clark St',
-        'Crown Hts-Utica Ave', 'Eastern Pkwy-Brooklyn Museum', 'Flatbush Ave-Brooklyn College',
-        'Franklin Ave-Medgar Evers College', 'Grand Army Plaza', 'Hoyt St', 'Nevins St',
-        'Newkirk Ave-Little Haiti', 'Park Place', 'President St-Medgar Evers College', 'Sterling St',
-        'Winthrop St', '15 St-Prospect Park', '18 Ave', '4 Ave-9 St', 'Avenue I', 'Avenue N',
-        'Avenue P', 'Avenue U', 'Avenue X', 'Bay Pkwy', 'Carroll St', 'Coney Island-Stillwell Ave',
-        'Ditmas Ave', 'Fort Hamilton Pkwy', 'Jay St-MetroTech', 'Kings Hwy', 'Neptune Ave',
-        'Smith-9 Sts', 'W 8 St-NY Aquarium', 'York St', '25 St', '36 St', '45 St', '49 St',
-        '77 St', 'Bay Ridge Ave', 'Bay Ridge-95 St', 'Court St', 'DeKalb Ave', 'Prospect Heights',
-        'Greenpoint Ave', 'Nassau Ave', 'New Utrecht Ave', '20 Ave', '25 Ave', '86 St', 'Prospect Park',
-        'Franklin Ave', 'Nostrand Ave', 'Junius St', 'Kingston Ave', 'New Lots Ave', 'Pennsylvania Ave',
-        'Rockaway Ave', 'Saratoga Ave', 'Sutter Ave-Rutland Rd', 'Van Siclen Ave', 'Chauncey St',
-        'Gates Ave', 'Halsey St', 'Kosciuszko St', 'Myrtle Ave', 'Broadway Junction', 'Alabama Ave',
-        '75 St-Elderts Ln', '85 St-Forest Pkwy', 'Cypress Hills', 'Norwood Ave', 'Cleveland St',
-        'Crescent St', 'Hewes St', 'Lorimer St', 'Marcy Ave', 'Myrtle-Wyckoff Aves', 'Seneca Ave',
-        'Fresh Pond Rd', 'Middle Village-Metropolitan Ave', 'Metropolitan Ave', 'Grand Ave-Newtown',
-        'Montrose Ave', 'Morgan Ave', 'Jefferson St', 'DeKalb Ave', 'Flushing Ave', 'Clinton-Washington Aves',
-        'Classon Ave', 'Botanic Garden'
-    ],
-    'Queens': [
-        '103 St-Corona Plaza', '111 St', '33 St-Rawson St', '34 St-Hudson Yards', '40 St-Lowery St',
-        '46 St-Bliss St', '61 St-Woodside', '69 St', '74 St-Broadway', '82 St-Jackson Hts',
-        '90 St-Elmhurst Ave', 'Court Sq', 'Court Sq-23 St', 'Flushing-Main St', 'Hunters Point Ave',
-        'Junction Blvd', 'Mets-Willets Point', 'Queensboro Plaza', 'Vernon Blvd-Jackson Ave',
-        '63 Dr-Rego Park', '67 Ave', 'Central Ave', 'Elmhurst Ave', 'Forest Ave', 'Forest Hills-71 Ave',
-        'Jackson Hts-Roosevelt Ave', 'Knickerbocker Ave', 'Northern Blvd', 'Queens Plaza',
-        'Steinway St', 'Woodhaven Blvd', '104 St', '121 St', 'Jamaica Center-Parsons/Archer',
-        'Sutphin Blvd-Archer Ave-JFK Airport', 'Sutphin Blvd', '169 St', '21 St-Queensbridge',
-        '75 Ave', 'Briarwood', 'Jamaica-179 St', 'Kew Gardens-Union Tpke', 'Parsons Blvd',
-        'Roosevelt Island', '65 St', 'Grand Ave-Newtown', 'Woodhaven Blvd',
-        'Beach 105 St', 'Beach 90 St', 'Beach 98 St', 'Broad Channel', 'Rockaway Park-Beach 116 St'
-    ],
-    'The Bronx': [
-        '149 St-Grand Concourse', '174 St', '219 St', '225 St', '233 St', '3 Ave-149 St',
-        'Allerton Ave', 'Bronx Park East', 'Burke Ave', 'E 180 St', 'Freeman St', 'Gun Hill Rd',
-        'Intervale Ave', 'Jackson Ave', 'Nereid Ave', 'Pelham Pkwy', 'Prospect Ave', 'Simpson St',
-        'Wakefield-241 St', 'West Farms Sq-E Tremont Ave', '138 St-Grand Concourse', '161 St-Yankee Stadium',
-        '167 St', '170 St', '176 St', '183 St', 'Bedford Park Blvd-Lehman College', 'Burnside Ave',
-        'Fordham Rd', 'Kingsbridge Rd', 'Mosholu Pkwy', 'Mt Eden Ave', 'Woodlawn', '3 Ave-138 St',
-        'Brook Ave', 'Cypress Ave', 'E 143 St-St Mary\'s St', 'E 149 St', 'Elder Ave', 'Hunts Point Ave',
-        'Longwood Ave', 'Middletown Rd', 'Morrison Ave-Soundview', 'Parkchester', 'Pelham Bay Park',
-        'St Lawrence Ave', 'Westchester Sq-E Tremont Ave', 'Whitlock Ave', 'Zerega Ave',
-        'Baychester Ave', 'Eastchester-Dyre Ave', 'Morris Park', 'Buhre Ave', 'Castle Hill Ave'
-    ],
-    'Staten Island': [
-        'Annadale', 'Arthur Kill', 'Bay Terrace', 'Clifton', 'Dongan Hills', 'Eltingville',
-        'Grant City', 'Grasmere', 'Great Kills', 'Huguenot', 'Jefferson Ave', 'New Dorp',
-        'Oakwood Heights', 'Old Town', 'Pleasant Plains', 'Prince\'s Bay', 'Richmond Valley',
-        'St George', 'Stapleton', 'Tompkinsville', 'Tottenville'
-    ]
-};
-
-// Get borough for a station
-function getStationBorough(stationName) {
-    for (const [borough, stations] of Object.entries(boroughMapping)) {
-        if (stations.some(station =>
-            stationName.toLowerCase().includes(station.toLowerCase()) ||
-            station.toLowerCase().includes(stationName.toLowerCase()) ||
-            stationName === station
-        )) {
-            return borough;
-        }
-    }
-    return 'Unknown';
+function getStationBorough(stationName, line) {
+    return findStation(stationName, line)?.borough || 'Unknown';
 }
 
 // Borough colors for pie chart
@@ -366,143 +287,91 @@ function shortenStationName(name, maxLength = 20) {
     return name.substring(0, maxLength - 3) + '...';
 }
 
-// Load transfer stations mapping
-let transferStationsMapping = {};
-async function loadTransferStations() {
-    try {
-        const response = await fetch('../../data/transfer_stations.json');
-        transferStationsMapping = await response.json();
-        console.log('✅ Loaded transfer stations mapping');
-    } catch (error) {
-        console.error('❌ Failed to load transfer stations mapping:', error);
-        transferStationsMapping = {};
-    }
+// Resolve historical station names by line; ambiguous names are left ungrouped.
+let stationCatalog;
+let stationIndex = new Map();
+let stationDataReady;
+
+function normalizeStationName(name) {
+    return name.toLowerCase()
+        .replace(/aveenue/g, 'avenue')
+        .replace(/avve/g, 'av')
+        .replace(/\b(?:avenues|aves|avs|avenue|ave)\b/g, 'av')
+        .replace(/\bstreet\b/g, 'st')
+        .replace(/[^a-z0-9]/g, '');
 }
 
-// Find which transfer complex a station belongs to
-function findTransferComplex(stationName) {
-    for (const [complexId, complex] of Object.entries(transferStationsMapping)) {
-        if (complex.station_names.some(name =>
-            stationName.toLowerCase().includes(name.toLowerCase()) ||
-            name.toLowerCase().includes(stationName.toLowerCase()) ||
-            stationName === name
-        )) {
-            return {
-                id: complexId,
-                name: complex.complex_name,
-                lines: complex.lines
-            };
-        }
+async function loadTransferStations() {
+    const response = await fetch('../../data/transfer_stations.json?v=3');
+    if (!response.ok) {
+        throw new Error(`Could not load station data: ${response.status}`);
     }
-    return null;
+    stationCatalog = await response.json();
+    if (!Array.isArray(stationCatalog.stations) || !stationCatalog.complexes) {
+        throw new Error('Station data has an invalid format');
+    }
+    stationIndex = new Map();
+    stationCatalog.stations.forEach(station => {
+        [...new Set([...station.lines, ...station.historical_lines])].forEach(line => {
+            [station.name, station.display, ...station.aliases].forEach(name => {
+                const key = `${line}|${normalizeStationName(name)}`;
+                if (!stationIndex.has(key)) stationIndex.set(key, new Map());
+                stationIndex.get(key).set(station.id, station);
+            });
+        });
+    });
+}
+
+function findStation(stationName, line) {
+    const matches = [...(stationIndex.get(`${line}|${normalizeStationName(stationName)}`)?.values() || [])];
+    if (!matches.length || new Set(matches.map(station => station.complex_id)).size !== 1) {
+        return null;
+    }
+    return matches[0];
+}
+
+function findTransferComplex(stationName, line) {
+    const station = findStation(stationName, line);
+    if (!station || !stationCatalog.complexes[station.complex_id]) return null;
+    return {
+        id: station.complex_id,
+        name: stationCatalog.complexes[station.complex_id].replace(/\bAv\b/g, 'Ave'),
+        lines: [...new Set(stationCatalog.stations
+            .filter(item => item.complex_id === station.complex_id)
+            .flatMap(item => item.lines))]
+    };
 }
 
 // Consolidate stops that serve multiple lines
-function consolidateStopsByLines(stopData, rides) {
-    const consolidatedStops = {};
-    const stopLineUsage = {};
-
-    // First, track which lines are used at each stop and how frequently
-    rides.forEach(ride => {
-        const boardStop = ride.board_stop;
-        const departStop = ride.depart_stop;
-        const line = ride.line;
-
-        [boardStop, departStop].forEach(stop => {
-            if (stop) {
-                if (!stopLineUsage[stop]) {
-                    stopLineUsage[stop] = {};
-                }
-                stopLineUsage[stop][line] = (stopLineUsage[stop][line] || 0) + 1;
-            }
-        });
-    });
-
-    // Process the stop data and consolidate by transfer complexes
+function consolidateStopsByLines(stopData) {
+    const consolidatedStops = new Map();
     stopData.forEach(item => {
         const stopName = item.stop_name;
-        const count = item.visit_count || item.transfer_count;
-
-        // Check if this station is part of a transfer complex
-        const transferComplex = findTransferComplex(stopName);
-        const consolidationKey = transferComplex ? transferComplex.name : stopName;
-
-        // Find the most frequently used line at this stop
-        let primaryLine = null;
-        let maxUsage = 0;
-        let allLinesAtStop = [];
-
-        if (stopLineUsage[stopName]) {
-            for (const [line, usage] of Object.entries(stopLineUsage[stopName])) {
-                allLinesAtStop.push(line);
-                if (usage > maxUsage) {
-                    maxUsage = usage;
-                    primaryLine = line;
-                }
-            }
-        }
-
-        // If it's a transfer complex, use the most prominent line from the complex
-        if (transferComplex) {
-            // Find the most used line from the transfer complex's available lines
-            let bestLine = primaryLine;
-            let bestLineUsage = maxUsage;
-
-            for (const complexLine of transferComplex.lines) {
-                if (stopLineUsage[stopName] && stopLineUsage[stopName][complexLine] > bestLineUsage) {
-                    bestLine = complexLine;
-                    bestLineUsage = stopLineUsage[stopName][complexLine];
-                }
-            }
-            primaryLine = bestLine || transferComplex.lines[0]; // Fallback to first line in complex
-        }
-
-        // Use the primary line or default
-        const lineForColor = primaryLine || 'S'; // Default to shuttle gray
-
-        if (!consolidatedStops[consolidationKey]) {
-            consolidatedStops[consolidationKey] = {
-                stop_name: consolidationKey,
-                count: count,
-                primary_line: lineForColor,
-                lines: transferComplex ? transferComplex.lines : allLinesAtStop,
-                color: getMTAColor(lineForColor),
+        const count = item.count ?? item.visit_count ?? item.transfer_count;
+        const station = findStation(stopName, item.line);
+        const transferComplex = findTransferComplex(stopName, item.line);
+        const key = transferComplex ? `complex:${transferComplex.id}`
+            : station ? `station:${station.id}` : `unresolved:${item.line}:${stopName}`;
+        if (!consolidatedStops.has(key)) {
+            consolidatedStops.set(key, {
+                stop_name: transferComplex ? transferComplex.name : station ? stopName : `${stopName} (${item.line}; unrecognized)`,
+                count: 0,
+                lines: transferComplex ? transferComplex.lines : station ? station.lines : [item.line],
                 is_transfer_complex: !!transferComplex,
-                original_stations: [stopName]
-            };
-        } else {
-            // Consolidate counts and track original stations
-            consolidatedStops[consolidationKey].count += count;
-            if (!consolidatedStops[consolidationKey].original_stations.includes(stopName)) {
-                consolidatedStops[consolidationKey].original_stations.push(stopName);
-            }
-
-            // Merge lines arrays to avoid duplicates
-            if (transferComplex) {
-                // Use transfer complex lines
-                consolidatedStops[consolidationKey].lines = [...new Set([...consolidatedStops[consolidationKey].lines, ...transferComplex.lines])];
-            } else {
-                // Add any new lines from this station
-                consolidatedStops[consolidationKey].lines = [...new Set([...consolidatedStops[consolidationKey].lines, ...allLinesAtStop])];
-            }
-
-            // Update primary line if this station has higher usage for a line
-            if (stopLineUsage[stopName]) {
-                for (const [line, usage] of Object.entries(stopLineUsage[stopName])) {
-                    const totalUsageForThisLine = Object.values(consolidatedStops[consolidationKey].original_stations)
-                        .reduce((sum, station) => sum + (stopLineUsage[station]?.[line] || 0), 0);
-
-                    if (totalUsageForThisLine > maxUsage) {
-                        maxUsage = totalUsageForThisLine;
-                        consolidatedStops[consolidationKey].primary_line = line;
-                        consolidatedStops[consolidationKey].color = getMTAColor(line);
-                    }
-                }
-            }
+                original_stations: [],
+                lineCounts: {}
+            });
         }
+        const group = consolidatedStops.get(key);
+        group.count += count;
+        group.lineCounts[item.line] = (group.lineCounts[item.line] || 0) + count;
+        if (!group.original_stations.includes(stopName)) group.original_stations.push(stopName);
     });
-
-    const result = Object.values(consolidatedStops).sort((a, b) => b.count - a.count);
+    const result = [...consolidatedStops.values()].map(group => {
+        group.primary_line = Object.entries(group.lineCounts).sort((a, b) => b[1] - a[1])[0][0];
+        group.color = getMTAColor(group.primary_line);
+        return group;
+    }).sort((a, b) => b.count - a.count);
     console.log('🔄 Consolidated', stopData.length, 'stations into', result.length, 'entries');
     return result;
 }
@@ -517,9 +386,14 @@ function processLineData(lineData) {
 
 // Initialize page
 document.addEventListener('DOMContentLoaded', async () => {
+    if (typeof Chart === 'undefined') {
+        console.error('Chart library failed to load');
+        showError('Chart library failed to load. Please refresh and try again.');
+        return;
+    }
     setupFilterButtons();
     setupCustomDateRange();
-    await loadTransferStations(); // Load transfer stations mapping first
+    stationDataReady = loadTransferStations();
     await loadAllData();
 });
 
@@ -651,95 +525,61 @@ function getDateFilter() {
     }
 }
 
+function countStopsByLine(rides, transfersOnly = false) {
+    const counts = new Map();
+    rides.forEach(ride => {
+        if (transfersOnly && ride.transferred !== true && ride.transferred !== 1) return;
+        const stops = transfersOnly ? [ride.depart_stop] : [ride.board_stop, ride.depart_stop];
+        stops.filter(Boolean).forEach(stop => {
+            const key = JSON.stringify([ride.line, stop]);
+            if (!counts.has(key)) counts.set(key, { stop_name: stop, line: ride.line, count: 0 });
+            counts.get(key).count++;
+        });
+    });
+    return [...counts.values()];
+}
+
+async function loadRides(params) {
+    const fetchPage = async page => {
+        const query = new URLSearchParams(params);
+        query.set('per_page', '1000');
+        query.set('page', String(page));
+        const response = await fetch(`${backendUrl}/rides/?${query}`);
+        if (!response.ok) throw new Error(`Rides: ${response.status} ${response.statusText}`);
+        const body = await response.json();
+        if (!Array.isArray(body.rides) || !Number.isInteger(body.pagination?.pages)) {
+            throw new Error('Rides response has an invalid format');
+        }
+        return body;
+    };
+    const first = await fetchPage(1);
+    const remaining = await Promise.all(
+        Array.from({ length: Math.max(0, first.pagination.pages - 1) }, (_, index) => fetchPage(index + 2))
+    );
+    return [first, ...remaining].flatMap(page => page.rides);
+}
+
 // Load all data and update charts
 async function loadAllData() {
     const loadId = ++latestLoad;
     try {
         showLoading();
+        await stationDataReady;
+        if (loadId !== latestLoad) return;
         const dateFilter = getDateFilter();
 
-        let params = '';
-        if (dateFilter) {
-            if (dateFilter.start && dateFilter.end) {
-                params = `?start=${dateFilter.start}&end=${dateFilter.end}`;
-            } else {
-                params = `?since=${dateFilter}`;
-            }
-        }
-
-        console.log('🔍 Loading data with URLs:');
-        console.log(`- Rides: ${backendUrl}/rides/${params}&per_page=1000`);
-        console.log(`- Visited: ${backendUrl}/stats/visited-stops${params}`);
-        console.log(`- Transfers: ${backendUrl}/stats/transfer-stops${params}`);
-        console.log(`- Lines: ${backendUrl}/stats/popular-lines${params}`);
-
-        // Fetch all data with proper trailing slashes and error handling
-        const [ridesResponse, visitedResponse, transfersResponse, linesResponse] = await Promise.all([
-            fetch(`${backendUrl}/rides/${params}${params ? '&' : '?'}per_page=1000`, {
-                method: 'GET',
-                headers: {
-                    'Accept': 'application/json',
-                    'Content-Type': 'application/json',
-                },
-                mode: 'cors'
-            }),
-            fetch(`${backendUrl}/stats/visited-stops${params}`, {
-                method: 'GET',
-                headers: {
-                    'Accept': 'application/json',
-                    'Content-Type': 'application/json',
-                },
-                mode: 'cors'
-            }),
-            fetch(`${backendUrl}/stats/transfer-stops${params}`, {
-                method: 'GET',
-                headers: {
-                    'Accept': 'application/json',
-                    'Content-Type': 'application/json',
-                },
-                mode: 'cors'
-            }),
-            fetch(`${backendUrl}/stats/popular-lines${params}`, {
-                method: 'GET',
-                headers: {
-                    'Accept': 'application/json',
-                    'Content-Type': 'application/json',
-                },
-                mode: 'cors'
-            })
+        const params = new URLSearchParams(dateFilter || {});
+        const query = params.toString();
+        const [ridesArray, linesResponse] = await Promise.all([
+            loadRides(params),
+            fetch(`${backendUrl}/stats/popular-lines${query ? `?${query}` : ''}`)
         ]);
-
-        console.log('📡 Response status codes:', {
-            rides: ridesResponse.status,
-            visited: visitedResponse.status,
-            transfers: transfersResponse.status,
-            lines: linesResponse.status
-        });
-
-        if (!ridesResponse.ok || !visitedResponse.ok || !transfersResponse.ok || !linesResponse.ok) {
-            const errors = [];
-            if (!ridesResponse.ok) errors.push(`Rides: ${ridesResponse.status} ${ridesResponse.statusText}`);
-            if (!visitedResponse.ok) errors.push(`Visited: ${visitedResponse.status} ${visitedResponse.statusText}`);
-            if (!transfersResponse.ok) errors.push(`Transfers: ${transfersResponse.status} ${transfersResponse.statusText}`);
-            if (!linesResponse.ok) errors.push(`Lines: ${linesResponse.status} ${linesResponse.statusText}`);
-            throw new Error('API Errors: ' + errors.join(', '));
-        }
-
-        const rides = await ridesResponse.json();
-        const visitedStops = await visitedResponse.json();
-        const transferStops = await transfersResponse.json();
+        if (!linesResponse.ok) throw new Error(`Lines: ${linesResponse.status} ${linesResponse.statusText}`);
         const popularLines = await linesResponse.json();
         if (loadId !== latestLoad) return;
 
-        console.log('✅ Data loaded successfully:', {
-            rides: rides.rides ? rides.rides.length : 'N/A',
-            visitedStops: visitedStops.length,
-            transferStops: transferStops.length,
-            popularLines: popularLines.length
-        });
-
-        // Extract rides array from API response
-        const ridesArray = rides.rides || [];
+        const visitedStops = countStopsByLine(ridesArray);
+        const transferStops = countStopsByLine(ridesArray, true);
 
         // Ensure all canvas elements exist before updating charts
         ensureCanvasElements();
@@ -749,8 +589,8 @@ async function loadAllData() {
 
         // Update charts immediately - no delay needed since we're ensuring elements exist
         console.log('🎨 Starting chart updates...');
-        updateVisitedStopsChart(visitedStops, ridesArray);
-        updateTransferStopsChart(transferStops, ridesArray);
+        updateVisitedStopsChart(visitedStops);
+        updateTransferStopsChart(transferStops);
         updatePopularLinesChart(popularLines);
         updateBoroughChart(ridesArray);
         updateRidesOverTimeChart(ridesArray);
@@ -853,7 +693,7 @@ function updateSummaryStats(rides, visitedStops, transferStops, popularLines) {
     rides.forEach(ride => {
         [ride.board_stop, ride.depart_stop].forEach(stop => {
             if (stop) {
-                const borough = getStationBorough(stop);
+                const borough = getStationBorough(stop, ride.line);
                 boroughCounts[borough] = (boroughCounts[borough] || 0) + 1;
             }
         });
@@ -950,7 +790,7 @@ function stopsBarConfig(top10Data, metric) {
 }
 
 // Update visited stops chart
-function updateVisitedStopsChart(data, rides) {
+function updateVisitedStopsChart(data) {
     const chartElement = document.getElementById('visitedStopsChart');
     if (!chartElement) {
         console.error('❌ visitedStopsChart element not found after ensureCanvasElements');
@@ -974,7 +814,7 @@ function updateVisitedStopsChart(data, rides) {
     }
 
     // Consolidate stops and get colors
-    const consolidatedData = consolidateStopsByLines(data, rides);
+    const consolidatedData = consolidateStopsByLines(data);
     const top10Data = consolidatedData.slice(0, 10);
 
     // Log for debugging
@@ -994,7 +834,7 @@ function updateVisitedStopsChart(data, rides) {
 }
 
 // Update transfer stops chart
-function updateTransferStopsChart(data, rides) {
+function updateTransferStopsChart(data) {
     const chartElement = document.getElementById('transferStopsChart');
     if (!chartElement) {
         console.error('❌ transferStopsChart element not found after ensureCanvasElements');
@@ -1018,7 +858,7 @@ function updateTransferStopsChart(data, rides) {
     }
 
     // Consolidate stops and get colors
-    const consolidatedData = consolidateStopsByLines(data, rides);
+    const consolidatedData = consolidateStopsByLines(data);
     const top10Data = consolidatedData.slice(0, 10);
 
     // Log for debugging
@@ -1068,10 +908,8 @@ function updateBoroughChart(rides) {
     rides.forEach(ride => {
         [ride.board_stop, ride.depart_stop].forEach(stop => {
             if (stop) {
-                const borough = getStationBorough(stop);
-                if (borough !== 'Unknown') {
-                    boroughCounts[borough] = (boroughCounts[borough] || 0) + 1;
-                }
+                const borough = getStationBorough(stop, ride.line);
+                boroughCounts[borough] = (boroughCounts[borough] || 0) + 1;
             }
         });
     });

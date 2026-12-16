@@ -15,7 +15,7 @@
 
         async function loadSubwayData() {
             try {
-                const response = await fetch('../../data/stops.json');
+                const response = await fetch('../../data/stops.json?v=2');
                 stopsByLine = await response.json();
                 console.log('✅ Loaded subway data');
             } catch (error) {
@@ -394,8 +394,16 @@
 
                 // Set current values
                 const currentRide = parsedRidesData[index];
-                if (boardSelect) boardSelect.value = currentRide.board_stop;
-                if (departSelect) departSelect.value = currentRide.depart_stop;
+                [[boardSelect, currentRide.board_stop], [departSelect, currentRide.depart_stop]].forEach(([select, value]) => {
+                    if (!select || !value) return;
+                    if (![...select.options].some(option => option.value === value)) {
+                        const option = document.createElement('option');
+                        option.value = value;
+                        option.textContent = value;
+                        select.appendChild(option);
+                    }
+                    select.value = value;
+                });
             }
         }
 
