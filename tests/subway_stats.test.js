@@ -159,6 +159,25 @@ test('a missing chart library shows an error instead of blank charts', async () 
     assert.match(page.captured.wrappers[0].innerHTML, /Chart library failed to load/);
 });
 
+test('refreshes an existing chart when its wrapper returns to view', () => {
+    const page = createPage();
+    const calls = [];
+    const canvas = {};
+    const wrapper = { querySelector: () => canvas };
+    const chart = { resize: () => calls.push('resize'), update: mode => calls.push(mode) };
+    page.captured.wrappers = [wrapper];
+    page.context.Chart.getChart = element => element === canvas ? chart : null;
+    page.context.IntersectionObserver = class {
+        constructor(callback) { page.captured.onIntersection = callback; }
+        observe(element) { assert.equal(element, wrapper); }
+    };
+    page.run('setupChartVisibilityRefresh()');
+    page.captured.onIntersection([{ target: wrapper, isIntersecting: false }]);
+    assert.deepEqual(calls, []);
+    page.captured.onIntersection([{ target: wrapper, isIntersecting: true }]);
+    assert.deepEqual(calls, ['resize', 'none']);
+});
+
 function plain(value) {
     return JSON.parse(JSON.stringify(value));
 }

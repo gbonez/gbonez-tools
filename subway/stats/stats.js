@@ -394,9 +394,25 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
     setupFilterButtons();
     setupCustomDateRange();
+    setupChartVisibilityRefresh();
     stationDataReady = loadTransferStations();
     await loadAllData();
 });
+
+function setupChartVisibilityRefresh() {
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const canvas = entry.target.querySelector('canvas');
+            const chart = canvas && Chart.getChart(canvas);
+            if (chart) {
+                chart.resize();
+                chart.update('none');
+            }
+        });
+    });
+    document.querySelectorAll('.chart-wrapper').forEach(wrapper => observer.observe(wrapper));
+}
 
 // Setup filter button functionality
 function setupFilterButtons() {
