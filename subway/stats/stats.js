@@ -332,13 +332,14 @@ function findStation(stationName, line) {
 
 function findTransferComplex(stationName, line) {
     const station = findStation(stationName, line);
-    if (!station || !stationCatalog.complexes[station.complex_id]) return null;
+    if (!station) return null;
+    const members = stationCatalog.stations.filter(item => item.complex_id === station.complex_id);
+    const name = stationCatalog.complexes[station.complex_id] || (members.length > 1 ? members[0].display : null);
+    if (!name) return null;
     return {
         id: station.complex_id,
-        name: stationCatalog.complexes[station.complex_id].replace(/\bAv\b/g, 'Ave'),
-        lines: [...new Set(stationCatalog.stations
-            .filter(item => item.complex_id === station.complex_id)
-            .flatMap(item => item.lines))]
+        name: name.replace(/\bAv\b/g, 'Ave'),
+        lines: [...new Set(members.flatMap(item => item.lines))]
     };
 }
 

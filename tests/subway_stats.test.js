@@ -107,6 +107,25 @@ test('visit and transfer counts use the line associated with each ride', async (
     assert.equal(transfers.find(item => item.stop_name === '14 St/6 Ave').count, 2);
 });
 
+test('groups lines at shared stations omitted from the named complex list', async () => {
+    const page = createPage();
+    const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/transfer_stations.json'), 'utf8'));
+    page.context.fetch = async () => ({ ok: true, json: async () => catalog });
+    await page.run('loadTransferStations()');
+    const groups = plain(page.run(`consolidateStopsByLines([
+        {stop_name:'Queensboro Plaza', line:'N', count:10},
+        {stop_name:'Queensboro Plaza', line:'7', count:10},
+        {stop_name:'145 St', line:'A', count:1},
+        {stop_name:'145 St', line:'D', count:2},
+        {stop_name:'W 4 St-Wash Sq', line:'A', count:3},
+        {stop_name:'W 4 St-Wash Sq', line:'F', count:4}
+    ])`));
+    assert.deepEqual(groups.map(group => [group.stop_name, group.count]), [
+        ['Queensboro Plaza', 20], ['W 4 St-Wash Sq', 7], ['145 St', 3]
+    ]);
+    assert.deepEqual(groups[0].lines.sort(), ['7', '7X', 'N', 'W']);
+});
+
 test('every station offered by the ride form resolves to one official complex', async () => {
     const page = createPage();
     const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/transfer_stations.json'), 'utf8'));
